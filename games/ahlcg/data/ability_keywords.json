@@ -1,0 +1,849 @@
+[
+  {
+    "id": "9118e1b6-9092-5d61-9513-1d8285427197",
+    "source_lang": "en",
+    "source_text": "Advanced",
+    "translations": {
+      "en": "Advanced",
+      "ko": "강화된",
+      "ja": [
+        "強化版",
+        "__CURATED__"
+      ]
+    },
+    "metadata": {
+      "category": "ability_keyword",
+      "form": "plain",
+      "ko_source": "data",
+      "card_lines": 8,
+      "ja_source": "claude"
+    }
+  },
+  {
+    "id": "7e85fc8e-856f-58bb-8fa9-39ca84e8a290",
+    "source_lang": "en",
+    "source_text": "Alert",
+    "translations": {
+      "en": "Alert",
+      "ko": "경계",
+      "ja": [
+        "警戒",
+        "__CURATED__"
+      ]
+    },
+    "metadata": {
+      "category": "ability_keyword",
+      "form": "plain",
+      "ko_source": "rulebook",
+      "card_lines": 56,
+      "ja_source": "fan_pdf"
+    }
+  },
+  {
+    "id": "c954d35d-e32c-5f14-83ac-baec96756239",
+    "source_lang": "en",
+    "source_text": "Aloof",
+    "translations": {
+      "en": "Aloof",
+      "ko": "냉담한",
+      "ja": [
+        "遠隔",
+        "__CURATED__"
+      ]
+    },
+    "metadata": {
+      "category": "ability_keyword",
+      "form": "plain",
+      "ko_source": "rulebook",
+      "card_lines": 96,
+      "ja_source": "fan_pdf"
+    }
+  },
+  {
+    "id": "0eefc953-81dc-5c07-86e1-4b3b494d487d",
+    "source_lang": "en",
+    "source_text": "Bonded",
+    "translations": {
+      "en": "Bonded",
+      "ko": "결속",
+      "ja": [
+        "絆",
+        "__CURATED__"
+      ]
+    },
+    "metadata": {
+      "category": "ability_keyword",
+      "form": "paren",
+      "ko_source": "rulebook",
+      "card_lines": 26,
+      "ja_source": "claude"
+    }
+  },
+  {
+    "id": "4a2ad12d-3ff0-5645-adcd-53b6dceb4c06",
+    "source_lang": "en",
+    "source_text": "Campaign Mode only",
+    "translations": {
+      "en": "Campaign Mode only",
+      "ko": "캠페인 모드 전용",
+      "ja": [
+        "キャンペーンモードのみ",
+        "__CURATED__"
+      ]
+    },
+    "metadata": {
+      "category": "ability_keyword",
+      "form": "plain",
+      "ko_source": "data",
+      "card_lines": 0,
+      "ja_source": "fan_pdf"
+    }
+  },
+  {
+    "id": "7991366b-ab28-52a9-b030-9c2a616ff7d0",
+    "source_lang": "en",
+    "source_text": "Concealed",
+    "translations": {
+      "en": "Concealed",
+      "ko": "은신",
+      "ja": [
+        "潜伏",
+        "__CURATED__"
+      ]
+    },
+    "metadata": {
+      "category": "ability_keyword",
+      "form": "number",
+      "ko_source": "glossary",
+      "card_lines": 21,
+      "ja_source": "claude"
+    }
+  },
+  {
+    "id": "ec937c79-01e5-5a3d-a9b8-b55b88d82df7",
+    "source_lang": "en",
+    "source_text": "Customizable",
+    "translations": {
+      "en": "Customizable",
+      "ko": "맞춤형",
+      "ja": [
+        "カスタマイズ可能",
+        "__CURATED__"
+      ]
+    },
+    "metadata": {
+      "category": "ability_keyword",
+      "form": "plain",
+      "ko_source": "glossary+data",
+      "card_lines": 4,
+      "ja_source": "claude"
+    }
+  },
+  {
+    "id": "90563815-6da2-5003-a500-521360150b35",
+    "source_lang": "en",
+    "source_text": "Doomed",
+    "translations": {
+      "en": "Doomed",
+      "ko": [
+        "비운의",
+        "파멸할",
+        "불운한",
+        "__CURATED__"
+      ],
+      "ja": [
+        "命運尽きる",
+        "__CURATED__"
+      ]
+    },
+    "metadata": {
+      "category": "ability_keyword",
+      "form": "plain",
+      "ko_source": "none",
+      "card_lines": 4,
+      "generated": {
+        "ko": {
+          "model": "claude-opus-5-5",
+          "best": "비운의",
+          "candidates": [
+            {
+              "term": "비운의",
+              "reason": "Doomed는 시민처럼 무고한 적이 비극적 최후를 맞도록 정해진 성질을 나타내는 키워드입니다. 쓰러지면 현재 주요사건에 파멸을 놓는 효과와 '죽음과 파국이 예정된 운명'이라는 의미가 잘 맞습니다. '~의' 관형 수식형이라 카드 자체의 성질을 꾸미는 단독 라벨로 자연스럽게 읽힙니다. 번역 메모리에서 이미 'Doomed'를 '비운'으로 옮긴 사례('비운의 탐사')가 있어 기존 번역과도 이어집니다. '파멸(Doom)', '숙명(Fated)', '저주받은(Cursed)' 등 기존 용어와 겹치지 않아 혼동이 없고, 1920년대 비극적 분위기에도 어울립니다."
+            },
+            {
+              "term": "파멸할",
+              "reason": "쓰러지면 파멸 토큰을 놓는다는 규칙 효과를 용어에서 바로 떠올릴 수 있는 장점이 있습니다. 그러나 기존 용어 '파멸(Doom)'과 같은 어근을 써서 파멸 토큰이나 파멸 관련 효과 문구와 혼동될 위험이 큽니다. 미래형 관형사형이라 단독 라벨로 쓰면 다소 어색합니다."
+            },
+            {
+              "term": "불운한",
+              "reason": "형용사 관형사형이라 '냉담한', '끈질긴' 등 기존 키워드 형식과 일치하고 기존 용어와도 겹치지 않습니다. 다만 '운이 나쁜' 정도의 가벼운 뉘앙스여서, 파국이 예정되었다는 Doomed의 무게감과 파멸 효과와의 연관성을 충분히 전달하지 못합니다."
+            }
+          ],
+          "collisions": {}
+        }
+      },
+      "ja_source": "fan_pdf"
+    }
+  },
+  {
+    "id": "cbfdfdbb-0d1d-5bae-8044-d0133cf902c1",
+    "source_lang": "en",
+    "source_text": "Elusive",
+    "translations": {
+      "en": "Elusive",
+      "ko": "도주",
+      "ja": [
+        "人目を避ける",
+        "__CURATED__"
+      ]
+    },
+    "metadata": {
+      "category": "ability_keyword",
+      "form": "plain",
+      "ko_source": "rulebook",
+      "card_lines": 28,
+      "ja_source": "fan_pdf"
+    }
+  },
+  {
+    "id": "9d5e9b7a-8cbf-522b-a2cb-9d1e33cbaff7",
+    "source_lang": "en",
+    "source_text": "Exceptional",
+    "translations": {
+      "en": "Exceptional",
+      "ko": "특별",
+      "ja": [
+        "格別",
+        "__CURATED__"
+      ]
+    },
+    "metadata": {
+      "category": "ability_keyword",
+      "form": "plain",
+      "ko_source": "rulebook",
+      "card_lines": 26,
+      "ja_source": "fan_pdf"
+    }
+  },
+  {
+    "id": "08c35d71-34aa-5e99-9b02-14863c9f9f78",
+    "source_lang": "en",
+    "source_text": "Fast",
+    "translations": {
+      "en": "Fast",
+      "ko": "신속",
+      "ja": [
+        "迅速",
+        "__CURATED__"
+      ]
+    },
+    "metadata": {
+      "category": "ability_keyword",
+      "form": "plain",
+      "ko_source": "rulebook",
+      "card_lines": 33,
+      "ja_source": "fan_pdf"
+    }
+  },
+  {
+    "id": "970fd3ba-1480-5bc1-ade8-91f15df20ad4",
+    "source_lang": "en",
+    "source_text": "Hidden",
+    "translations": {
+      "en": "Hidden",
+      "ko": "숨김",
+      "ja": [
+        "秘匿",
+        "__CURATED__"
+      ]
+    },
+    "metadata": {
+      "category": "ability_keyword",
+      "form": "plain",
+      "ko_source": "rulebook",
+      "card_lines": 32,
+      "ja_source": "fan_pdf"
+    }
+  },
+  {
+    "id": "5b912f80-f5ea-5be2-8602-e40ce87fd182",
+    "source_lang": "en",
+    "source_text": "Hunter",
+    "translations": {
+      "en": "Hunter",
+      "ko": "사냥꾼",
+      "ja": [
+        "ハンター",
+        "__CURATED__"
+      ]
+    },
+    "metadata": {
+      "category": "ability_keyword",
+      "form": "plain",
+      "ko_source": "rulebook",
+      "card_lines": 295,
+      "ja_source": "fan_pdf"
+    }
+  },
+  {
+    "id": "797f6daa-67b1-5f38-85ac-94b009c4d86e",
+    "source_lang": "en",
+    "source_text": "Massive",
+    "translations": {
+      "en": "Massive",
+      "ko": "거대한",
+      "ja": [
+        "巨大",
+        "__CURATED__"
+      ]
+    },
+    "metadata": {
+      "category": "ability_keyword",
+      "form": "plain",
+      "ko_source": "rulebook",
+      "card_lines": 77,
+      "ja_source": "fan_pdf"
+    }
+  },
+  {
+    "id": "ee7712a0-3a5b-5b19-baa0-3ae65edc4d50",
+    "source_lang": "en",
+    "source_text": "Multiplayer only",
+    "translations": {
+      "en": "Multiplayer only",
+      "ko": "다인플레이 전용",
+      "ja": [
+        "マルチプレイ専用",
+        "__CURATED__"
+      ]
+    },
+    "metadata": {
+      "category": "ability_keyword",
+      "form": "plain",
+      "ko_source": "data",
+      "card_lines": 4,
+      "ja_source": "claude"
+    }
+  },
+  {
+    "id": "693f1358-4cfc-5a27-95af-c25d903557a1",
+    "source_lang": "en",
+    "source_text": "Myriad",
+    "translations": {
+      "en": "Myriad",
+      "ko": "무수한",
+      "ja": [
+        "無数",
+        "__CURATED__"
+      ]
+    },
+    "metadata": {
+      "category": "ability_keyword",
+      "form": "plain",
+      "ko_source": "rulebook",
+      "card_lines": 15,
+      "ja_source": "claude"
+    }
+  },
+  {
+    "id": "a78751f7-7714-5554-acf3-ffda43f893dd",
+    "source_lang": "en",
+    "source_text": "Partner",
+    "translations": {
+      "en": "Partner",
+      "ko": "동행",
+      "ja": [
+        "相棒",
+        "__CURATED__"
+      ]
+    },
+    "metadata": {
+      "category": "ability_keyword",
+      "form": "plain",
+      "ko_source": "data",
+      "card_lines": 18,
+      "note": "TM의 '동행 자산'에서 추정",
+      "ja_source": "claude"
+    }
+  },
+  {
+    "id": "ca5a4c14-0e1a-5c17-a998-faeedd4c8946",
+    "source_lang": "en",
+    "source_text": "Patrol",
+    "translations": {
+      "en": "Patrol",
+      "ko": "순찰",
+      "ja": [
+        "巡回",
+        "__CURATED__"
+      ]
+    },
+    "metadata": {
+      "category": "ability_keyword",
+      "form": "paren",
+      "ko_source": "rulebook",
+      "card_lines": 34,
+      "ja_source": "claude"
+    }
+  },
+  {
+    "id": "b922fa2c-2668-5dd9-b7d1-03f48e84692a",
+    "source_lang": "en",
+    "source_text": "Peril",
+    "translations": {
+      "en": "Peril",
+      "ko": "위험",
+      "ja": [
+        "危難",
+        "__CURATED__"
+      ]
+    },
+    "metadata": {
+      "category": "ability_keyword",
+      "form": "plain",
+      "ko_source": "rulebook",
+      "card_lines": 107,
+      "ja_source": "fan_pdf"
+    }
+  },
+  {
+    "id": "8abbfcce-66c6-50e6-825a-09208fe82488",
+    "source_lang": "en",
+    "source_text": "Permanent",
+    "translations": {
+      "en": "Permanent",
+      "ko": "영속",
+      "ja": [
+        "常在",
+        "__CURATED__"
+      ]
+    },
+    "metadata": {
+      "category": "ability_keyword",
+      "form": "plain",
+      "ko_source": "rulebook",
+      "card_lines": 38,
+      "ja_source": "fan_pdf"
+    }
+  },
+  {
+    "id": "7fac13ba-126e-5db0-924a-95bcfd3c43a1",
+    "source_lang": "en",
+    "source_text": "Predator",
+    "translations": {
+      "en": "Predator",
+      "ko": [
+        "포식자",
+        "포식",
+        "약육강식",
+        "__CURATED__"
+      ],
+      "ja": [
+        "捕食者",
+        "__CURATED__"
+      ]
+    },
+    "metadata": {
+      "category": "ability_keyword",
+      "form": "plain",
+      "ko_source": "none",
+      "card_lines": 12,
+      "generated": {
+        "ko": {
+          "model": "claude-opus-5-5",
+          "best": "포식자",
+          "candidates": [
+            {
+              "term": "포식자",
+              "reason": "이 키워드를 가진 적은 같은 장소에서 자신보다 전투 수치가 낮은 다른 적을 공격해 피해를 줍니다. 약한 적을 잡아먹는 존재라는 뜻이 규칙과 정확히 맞습니다. 확정 용어 'Hunter → 사냥꾼', 'Prey → 먹잇감'과 같은 행위자 명사 계열이라 키워드 줄에서 자연스럽게 읽히고 공식 용어처럼 보입니다. 기존 용어 목록에 없어 충돌도 없습니다. 번역 메모리의 'Deep One Predator → 심해인 포식자'와도 어휘가 일관되며, 사냥꾼(조사자를 쫓아 이동)과 뜻이 분명히 구별됩니다."
+            },
+            {
+              "term": "포식",
+              "reason": "다른 적에게 피해를 주는 행동을 나타내는 짧은 명사로, '보복'이나 '순찰'처럼 행동형 키워드 형식에 맞습니다. 다만 'Predator'는 존재를 가리키는 영어 단어입니다. 또한 같은 계열 키워드인 Hunter가 '사냥꾼'으로 확정되어 있어, 이와 나란히 놓으면 '포식자'보다 통일감이 떨어집니다."
+            },
+            {
+              "term": "약육강식",
+              "reason": "강한 적이 약한 적을 해치는 규칙 내용을 직관적으로 드러냅니다. 하지만 사자성어라 키워드 라벨로는 길고 수사적입니다. 원어와 대응이 느슨하고 건조한 규칙 문체에도 맞지 않아 차선책에 그칩니다."
+            }
+          ],
+          "collisions": {}
+        }
+      },
+      "ja_source": "claude"
+    }
+  },
+  {
+    "id": "7459cf3a-238e-5392-830f-4873f82d6d3d",
+    "source_lang": "en",
+    "source_text": "Relentless",
+    "translations": {
+      "en": "Relentless",
+      "ko": "끈질긴",
+      "ja": [
+        "執拗",
+        "__CURATED__"
+      ]
+    },
+    "metadata": {
+      "category": "ability_keyword",
+      "form": "plain",
+      "ko_source": "data",
+      "card_lines": 6,
+      "ja_source": "claude"
+    }
+  },
+  {
+    "id": "d8e038da-5c7e-567c-9f30-a804ba5e1db1",
+    "source_lang": "en",
+    "source_text": "Replacement",
+    "translations": {
+      "en": "Replacement",
+      "ko": [
+        "대체물",
+        "대체",
+        "교체본",
+        "__CURATED__"
+      ],
+      "ja": [
+        "代替",
+        "__CURATED__"
+      ]
+    },
+    "metadata": {
+      "category": "ability_keyword",
+      "form": "plain",
+      "ko_source": "none",
+      "card_lines": 1,
+      "note": "확인 필요",
+      "generated": {
+        "ko": {
+          "model": "claude-opus-5-5",
+          "best": "대체물",
+          "candidates": [
+            {
+              "term": "대체물",
+              "reason": "한국어판 카드(주연 배우 4종, 사일러스 마쉬·'재떨이' 피트 전용 카드)의 키워드 줄에 '○○ 덱 전용. 대체물.' 형태로 이미 쓰인 표기입니다. 따라서 공식 라벨로 볼 수 있습니다. 이 키워드는 해당 조사자의 고유 카드를 대신하여 덱에 넣을 수 있는 대체 판본임을 나타내는 규칙상 지위이므로 명사형이 적합합니다. 기존 용어 '그 대신(Instead)', '교체'류 용어와도 겹치지 않습니다."
+            },
+            {
+              "term": "대체",
+              "reason": "원래 카드를 대신하는 규칙 지위를 짧은 명사로 나타낸 표기입니다. '신속', '영속'처럼 두 글자 키워드 형식에 맞습니다. 다만 이미 출간된 카드에 '대체물'이 쓰였으므로 일관성 면에서는 차선입니다."
+            },
+            {
+              "term": "교체본",
+              "reason": "고유 카드의 다른 판본으로 바꿔 넣는다는 의미를 드러냅니다. 그러나 '사본(Copy)'과 혼동될 수 있고, 공식 표기 '대체물'과도 달라 채택하기 어렵습니다."
+            }
+          ],
+          "collisions": {}
+        }
+      },
+      "ja_source": "claude"
+    }
+  },
+  {
+    "id": "e9146764-40c1-5201-ba36-56c5f98fd49a",
+    "source_lang": "en",
+    "source_text": "Researched",
+    "translations": {
+      "en": "Researched",
+      "ko": "연구됨",
+      "ja": [
+        "研究済み",
+        "__CURATED__"
+      ]
+    },
+    "metadata": {
+      "category": "ability_keyword",
+      "form": "plain",
+      "ko_source": "rulebook",
+      "card_lines": 17,
+      "ja_source": "claude"
+    }
+  },
+  {
+    "id": "be522e98-9bcc-5002-8b91-9e20c3b9a2ac",
+    "source_lang": "en",
+    "source_text": "Retaliate",
+    "translations": {
+      "en": "Retaliate",
+      "ko": "보복",
+      "ja": [
+        "報復",
+        "__CURATED__"
+      ]
+    },
+    "metadata": {
+      "category": "ability_keyword",
+      "form": "plain",
+      "ko_source": "rulebook",
+      "card_lines": 157,
+      "ja_source": "fan_pdf"
+    }
+  },
+  {
+    "id": "6bf97f38-358f-5cad-be9d-7f94c00fe92a",
+    "source_lang": "en",
+    "source_text": "Seal",
+    "translations": {
+      "en": "Seal",
+      "ko": "봉인",
+      "ja": [
+        "封印",
+        "__CURATED__"
+      ]
+    },
+    "metadata": {
+      "category": "ability_keyword",
+      "form": "paren",
+      "ko_source": "rulebook",
+      "card_lines": 5,
+      "ja_source": "fan_pdf"
+    }
+  },
+  {
+    "id": "29f6c04e-7c10-5009-aa93-b7161b33eadb",
+    "source_lang": "en",
+    "source_text": "Starting",
+    "translations": {
+      "en": "Starting",
+      "ko": [
+        "시작",
+        "초기",
+        "개시",
+        "__CURATED__"
+      ],
+      "ja": [
+        "初期",
+        "__CURATED__"
+      ]
+    },
+    "metadata": {
+      "category": "ability_keyword",
+      "form": "plain",
+      "ko_source": "none",
+      "card_lines": 5,
+      "note": "덱 구성 키워드: 'You may begin the game with 1 copy of a starting card in your opening hand.'",
+      "generated": {
+        "ko": {
+          "model": "claude-opus-5-5",
+          "best": "시작",
+          "candidates": [
+            {
+              "term": "시작",
+              "reason": "이 키워드가 붙은 카드는 1장을 시작 손에 들고 게임을 시작할 수 있습니다. 이는 카드가 게임 시작 시점에 갖는 규칙상 지위이므로 짧은 명사가 알맞습니다. 번역 메모리에서도 'Starting'을 '시작'으로 옮겼고, '시작 플레이 영역'·'시작 자원' 같은 기존 규칙 용어와도 자연스럽게 이어집니다. '시작 카드'라는 표현도 그대로 성립합니다. 기존 용어 목록과 겹치지 않고, '신속'·'영속'처럼 키워드 줄에 단독으로 써도 간결하고 명확합니다."
+            },
+            {
+              "term": "초기",
+              "reason": "스페인어 'Inicial'과 같은 결의 표현으로, 게임 초기 상태에 관여한다는 의미를 전달합니다. 하지만 '초기 손', '초기 자원' 같은 표현은 이 게임의 한국어판에서 쓰이지 않습니다. 단독 키워드로 읽으면 '초기화'나 '초기 버전'처럼 뜻이 흐려질 수 있어 차선입니다."
+            },
+            {
+              "term": "개시",
+              "reason": "'시작'의 한자어 동의어로 격식 있는 규칙 어조에 어울립니다. 다만 '게임 개시', '행동 개시'처럼 절차의 시작을 가리키는 느낌이 강합니다. 그래서 카드가 시작 손에 포함될 수 있다는 지위를 나타내기에는 덜 직관적이고, 기존 '시작 자원' 등과의 연결성도 떨어집니다."
+            }
+          ],
+          "collisions": {}
+        }
+      },
+      "ja_source": "claude"
+    }
+  },
+  {
+    "id": "cf923cf5-6c92-53d0-bec1-d9735c9b2635",
+    "source_lang": "en",
+    "source_text": "Surge",
+    "translations": {
+      "en": "Surge",
+      "ko": "급증",
+      "ja": [
+        "殺到",
+        "__CURATED__"
+      ]
+    },
+    "metadata": {
+      "category": "ability_keyword",
+      "form": "plain",
+      "ko_source": "rulebook",
+      "card_lines": 32,
+      "ja_source": "fan_pdf"
+    }
+  },
+  {
+    "id": "f2ececca-f821-5826-8281-79f1dcff98ff",
+    "source_lang": "en",
+    "source_text": "Swarming",
+    "translations": {
+      "en": "Swarming",
+      "ko": "무리",
+      "ja": [
+        "群れ",
+        "__CURATED__"
+      ]
+    },
+    "metadata": {
+      "category": "ability_keyword",
+      "form": "number",
+      "ko_source": "glossary",
+      "card_lines": 9,
+      "ja_source": "claude"
+    }
+  },
+  {
+    "id": "8097e8a4-7980-5fbd-a32e-a1c7e7906422",
+    "source_lang": "en",
+    "source_text": "Uses",
+    "translations": {
+      "en": "Uses",
+      "ko": "사용",
+      "ja": [
+        "使用",
+        "__CURATED__"
+      ]
+    },
+    "metadata": {
+      "category": "ability_keyword",
+      "form": "uses",
+      "ko_source": "glossary+data",
+      "card_lines": 245,
+      "ja_source": "fan_pdf"
+    }
+  },
+  {
+    "id": "0bd9f3f3-c10f-5bfd-9bb8-dcca9f49ed2d",
+    "source_lang": "en",
+    "source_text": "Veiled",
+    "translations": {
+      "en": "Veiled",
+      "ko": "가려진",
+      "ja": [
+        "隠蔽",
+        "__CURATED__"
+      ]
+    },
+    "metadata": {
+      "category": "ability_keyword",
+      "form": "plain",
+      "ko_source": "data",
+      "card_lines": 22,
+      "ja_source": "claude"
+    }
+  },
+  {
+    "id": "e6a643f8-0a9c-51e9-851a-29acd1cb9c7f",
+    "source_lang": "en",
+    "source_text": "Vengeance",
+    "translations": {
+      "en": "Vengeance",
+      "ko": "복수",
+      "ja": [
+        "復讐ポイント",
+        "__CURATED__"
+      ]
+    },
+    "metadata": {
+      "category": "ability_keyword",
+      "form": "number",
+      "ko_source": "glossary",
+      "card_lines": 0,
+      "note": "카드 표기 'Vengeance 1.' → '복수 1점.'",
+      "ja_source": "fan_pdf"
+    }
+  },
+  {
+    "id": "0ba5bb4d-2082-53f7-bb49-d91c33375df9",
+    "source_lang": "en",
+    "source_text": "Victory",
+    "translations": {
+      "en": "Victory",
+      "ko": "승점",
+      "ja": [
+        "勝利ポイント",
+        "__CURATED__"
+      ]
+    },
+    "metadata": {
+      "category": "ability_keyword",
+      "form": "number",
+      "ko_source": "glossary",
+      "card_lines": 0,
+      "note": "'Victory 1.' → '승점 1점.'",
+      "ja_source": "fan_pdf"
+    }
+  },
+  {
+    "id": "bf74ffe3-ad1b-5d1a-9470-4d8b93f13921",
+    "source_lang": "en",
+    "source_text": "Warring",
+    "translations": {
+      "en": "Warring",
+      "ko": [
+        "전쟁중",
+        "호전적인",
+        "항쟁",
+        "전쟁 중인",
+        "__CURATED__"
+      ],
+      "ja": [
+        "抗争",
+        "__CURATED__"
+      ]
+    },
+    "metadata": {
+      "category": "ability_keyword",
+      "form": "plain",
+      "ko_source": "none",
+      "card_lines": 11,
+      "generated": {
+        "ko": {
+          "model": "claude-opus-5-5",
+          "best": "호전적인",
+          "candidates": [
+            {
+              "term": "호전적인",
+              "reason": "이 키워드는 서로 다른 세력의 적끼리 적대하며 가장 가까운 상대 세력 적에게 다가가 싸우게 만듭니다. 이는 카드 자체의 기질과 태도를 나타내므로, '냉담한(Aloof)'·'끈질긴(Relentless)'처럼 관형형으로 맞췄습니다. 스페인어·이탈리아어판의 '교전을 즐기는(Beligerante)'과도 뜻이 같고, 기존 용어와 겹치지 않으며 키워드 줄에서 '냉담한. 호전적인.'처럼 자연스럽게 읽힙니다."
+            },
+            {
+              "term": "항쟁",
+              "reason": "세력 간에 맞서 싸우는 행동을 짧은 명사로 나타낸 안입니다. 다만 이 키워드는 행동보다 적이 지닌 적대적 성향에 가까워서, 태도는 관형형으로 쓴다는 원칙에 비춰 차선으로 둡니다. '교전(Engage)'과 혼동되지 않는다는 장점은 있습니다."
+            },
+            {
+              "term": "전쟁 중인",
+              "reason": "독일어판 'Im Krieg'처럼 세력 간 전쟁 상태라는 뜻을 직역한 안입니다. 그러나 두 단어로 된 구절이라 키워드 라벨로는 다소 길고 어색합니다. 또한 '교전 중인(Engaged)'과 형태가 비슷해 혼동될 우려가 있어 후순위로 둡니다."
+            }
+          ],
+          "collisions": {}
+        }
+      },
+      "ja_source": "claude"
+    }
+  },
+  {
+    "id": "a20a4e2f-cd40-52c1-8f07-a16f60cc34df",
+    "source_lang": "en",
+    "source_text": "Blob",
+    "translations": {
+      "en": "Blob",
+      "ko": [
+        "멍울",
+        "__CURATED__"
+      ],
+      "ja": [
+        "ブロブ",
+        "__CURATED__"
+      ],
+      "zh-cn": [
+        "团块",
+        "__CURATED__"
+      ],
+      "zh": "團塊"
+    },
+    "metadata": {
+      "category": "ability_keyword",
+      "form": "number",
+      "ko_source": "user",
+      "ja_source": "claude",
+      "zh-cn_source": "zh official 團塊 in simplified (zh-cn TM is 94% simplified, 2026-12-07)",
+      "zh_source": "official",
+      "card_lines": 13,
+      "note": "The Blob That Ate Everything 전용 숫자형 키워드(Blob X, Blob 3). ko는 제품명 '(그거 빼고) 모든 것을 집어삼켜버린 멍울'을 따른 사용자 결정(2026-12-07). 이전 기계 번역은 점액/블롭이 섞였다"
+    }
+  }
+]

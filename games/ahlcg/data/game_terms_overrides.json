@@ -1,0 +1,911 @@
+{
+  "_about": "게임 용어 보강의 사람 결정분(문형 틀, 분류, 정의). 번역은 game_terms_manual.json에 둔다. usage_pattern은 언어별({\"ko\": …}), 대상 언어 값이 없으면 붙이지 않는다. scripts/build_game_terms.py가 읽는다. match_variants는 사전 매칭에 더할 표기다(예: 'X Action'의 동사형). 어간이 흔한 낱말과 겹치는 것(investigate→investigator, activate→active)은 넣지 않는다.",
+  "overrides": {
+    "\"As if...\"": {
+      "usage_pattern": {
+        "ko": "X as if Y → 마치 Y인 것처럼 (간주하여) X",
+        "ja": "X as if Y → あたかもYであるかのようにX"
+      },
+      "classified_type": "grammar"
+    },
+    "Additional Cost": {
+      "usage_pattern": {
+        "ko": "As an additional cost to play X, Y → X를 플레이하기 위한 추가 비용으로, Y",
+        "ja": "As an additional cost to play X, Y → Xをプレイするための追加のコストとして、Y"
+      },
+      "classified_type": "grammar"
+    },
+    "Advance": {
+      "usage_pattern": {
+        "ko": "advance (directly) to agenda 2a → (즉시) 주요사건 2a로 진행합니다",
+        "ja": "advance (directly) to agenda 2a → (直ちに)アジェンダ2aに進む"
+      },
+      "classified_type": "grammar"
+    },
+    "After": {
+      "usage_pattern": {
+        "ko": "After X: Y → X한 후: Y",
+        "ja": "After X: Y → Xした後で: Y"
+      },
+      "classified_type": "grammar"
+    },
+    "At your location": {
+      "usage_pattern": {
+        "ko": "at your location → 당신이 위치한 장소에(서)",
+        "ja": "at your location → 君のロケーションに(居る)"
+      },
+      "classified_type": "grammar",
+      "definition": "Refers to the location your investigator currently occupies."
+    },
+    "Bearer": {
+      "usage_pattern": {
+        "ko": "the bearer of this weakness → 이 약점의 보유자 / Prey - Bearer → 먹잇감 - 이 약점의 보유자",
+        "ja": "the bearer of this weakness → この弱点カードの担い手 / Prey - Bearer → 獲物 – この弱点カードの担い手"
+      }
+    },
+    "Cannot": {
+      "usage_pattern": {
+        "ko": "X cannot Y → X는 Y할 수 없습니다",
+        "ja": "X cannot Y → XはYすることができない"
+      },
+      "classified_type": "grammar"
+    },
+    "Choose one": {
+      "usage_pattern": {
+        "ko": "X must decide (choose one): → X는 다음 중 하나를 선택해야 합니다:",
+        "ja": "X must decide (choose one): → Xは以下から1 つを選ばなければならない:"
+      },
+      "classified_type": "grammar",
+      "definition": "Presents a list of options from which exactly one is chosen."
+    },
+    "Commit": {
+      "usage_pattern": {
+        "ko": "Commit X to a skill test → 능력 테스트에 X를 소모합니다",
+        "ja": "Commit X to a skill test → スキルチェックにXを使用する"
+      },
+      "classified_type": "grammar",
+      "definition": "Places a card from hand onto a skill test to add its icons and effects."
+    },
+    "Connecting Location": {
+      "usage_pattern": {
+        "ko": "a connecting location → 이어진 장소 한 곳",
+        "ja": "a connecting location → 接続したロケーション1 ヶ所"
+      }
+    },
+    "Customizable": {
+      "usage_pattern": {
+        "ko": "Customizable. → 맞춤형.",
+        "ja": "Customizable. → カスタマイズ可能。"
+      },
+      "classified_type": "grammar",
+      "definition": "A keyword on cards whose upgrades are purchased individually on an upgrade sheet."
+    },
+    "Deal damage": {
+      "usage_pattern": {
+        "ko": "Deal N damage to X → X에게 피해를 N 줍니다",
+        "ja": "Deal N damage to X → XにダメージをN 点与える"
+      },
+      "classified_type": "grammar"
+    },
+    "Deal horror": {
+      "usage_pattern": {
+        "ko": "Deal N horror to X → X에게 공포를 N 줍니다",
+        "ja": "Deal N horror to X → Xに恐怖をN 点与える"
+      },
+      "classified_type": "grammar"
+    },
+    "Deckbuilding Requirements": {
+      "usage_pattern": {
+        "ko": "<b>Deckbuilding Requirements</b> (do not count toward deck size): X → <b>덱 구성 요구조건</b>(덱 크기에 포함되지 않습니다): X",
+        "ja": "<b>Deckbuilding Requirements</b> (do not count toward deck size): X → <b>デッキ構築の必要事項</b> (デッキサイズの枚数に数えない): X"
+      },
+      "classified_type": "grammar",
+      "definition": "Cards an investigator's deck must include, which do not count toward deck size."
+    },
+    "Defeat": {
+      "usage_pattern": {
+        "ko": "X is defeated → X가 쓰러집니다 / defeat X → X를 쓰러뜨립니다",
+        "ja": "X is defeated → Xが倒される / defeat X → Xを倒す"
+      }
+    },
+    "Different": {
+      "usage_pattern": {
+        "ko": "different X → 서로 다른 X / a different enemy → 또 다른 적 하나",
+        "ja": "different X → 異なるX / a different enemy → 別の敵1 体"
+      },
+      "classified_type": "grammar",
+      "definition": "Different cards have different titles; different abilities or actions are non-identical or on separate cards."
+    },
+    "Direct Damage": {
+      "usage_pattern": {
+        "ko": "Take N direct damage → 직접적인 피해를 N 받습니다",
+        "ja": "Take N direct damage → 直接的ダメージをN 点受ける"
+      },
+      "definition": "Direct damage must be assigned to the specified card and cannot be reassigned."
+    },
+    "Direct Horror": {
+      "usage_pattern": {
+        "ko": "Take N direct horror → 직접적인 공포를 N 받습니다",
+        "ja": "Take N direct horror → 直接的恐怖をN 点受ける"
+      }
+    },
+    "Discover": {
+      "usage_pattern": {
+        "ko": "Discover N clue(s) at your location → 당신이 위치한 장소에서 단서를 N개 발견합니다",
+        "ja": "Discover N clue(s) at your location → 君のロケーションでクルートークンをN 個発見する"
+      },
+      "classified_type": "grammar",
+      "definition": "Takes clues from a location and places them on your investigator."
+    },
+    "Do not": {
+      "usage_pattern": {
+        "ko": "Do not X → X하지 않습니다 (시나리오 안내문의 직접 지시는 'X하지 마세요')",
+        "ja": "Do not X → Xしない (シナリオの指示文で読者に直接指示する時は「Xしないこと」)"
+      },
+      "classified_type": "grammar",
+      "definition": "Prohibits the stated action."
+    },
+    "Doom Threshold": {
+      "usage_pattern": {
+        "ko": "reach its doom threshold → 파멸 한계값에 도달합니다",
+        "ja": "reach its doom threshold → 破滅閾値に達する"
+      },
+      "classified_type": "grammar",
+      "definition": "The amount of doom that causes the current agenda to advance."
+    },
+    "Draw X card(s)": {
+      "usage_pattern": {
+        "ko": "Draw X card(s) → 카드를 X장 뽑습니다",
+        "ja": "Draw X card(s) → カードをX 枚引く"
+      },
+      "classified_type": "grammar"
+    },
+    "Each investigator": {
+      "usage_pattern": {
+        "ko": "Each investigator takes 1 horror → 모든 조사자는 공포를 1씩 받습니다",
+        "ja": "Each investigator takes 1 horror → 各探索者は恐怖を1 点受ける"
+      },
+      "classified_type": "grammar",
+      "definition": "Refers to every investigator individually; each resolves the effect for themselves."
+    },
+    "Either ... or": {
+      "usage_pattern": {
+        "ko": "either X or Y → X하거나 (또는) Y (매번 고를 수 있는 선택이면 끝에 '(교차 선택 가능)'을 붙인다)",
+        "ja": "either X or Y → XするかYするかのどちらかを行う"
+      },
+      "classified_type": "grammar",
+      "definition": "Offers a choice between the listed options."
+    },
+    "Engaged": {
+      "usage_pattern": {
+        "ko": "X engaged with you → 당신과 교전 중인 X",
+        "ja": "X engaged with you → 君と交戦中のX"
+      }
+    },
+    "Enters Play": {
+      "usage_pattern": {
+        "ko": "X enters play → X가 플레이 영역에 들어옵니다",
+        "ja": "X enters play → Xがプレイに入る"
+      },
+      "classified_type": "grammar"
+    },
+    "Exhaust, Exhausted": {
+      "usage_pattern": {
+        "ko": "Exhaust X: → X를 소진합니다: / enters play exhausted → 소진 상태로 플레이 영역에 들어옵니다",
+        "ja": "Exhaust X: → Xを疲弊状態にする: / enters play exhausted → 疲弊状態でプレイに入る"
+      }
+    },
+    "Fail by": {
+      "usage_pattern": {
+        "ko": "If you fail by N or less → 난이도에 모자란 차이 N 이하로 실패하면 / for each point you failed by → 난이도에 모자란 차이마다(만큼)",
+        "ja": "If you fail by N or less → N 点以下の差で失敗した場合 / for each point you failed by → 不足した1 点ごとに"
+      },
+      "classified_type": "grammar",
+      "definition": "The amount by which the modified skill value falls short of the test's difficulty."
+    },
+    "For each": {
+      "usage_pattern": {
+        "ko": "Y for each X → X마다 Y (수치에 '씩': X마다 비용을 1씩 낮춥니다)",
+        "ja": "Y for each X → XごとにY"
+      },
+      "classified_type": "grammar",
+      "definition": "Performs an effect once per instance of the stated condition, resolved together when possible."
+    },
+    "For this skill test": {
+      "usage_pattern": {
+        "ko": "You get +N X for this skill test → 당신은 이번 능력 테스트에서 +N X를 얻습니다 / for this attack → 이번 공격에서",
+        "ja": "You get +N X for this skill test → 君はこのスキルチェックにX+N を得る / for this attack → この攻撃に"
+      },
+      "classified_type": "grammar",
+      "definition": "Limits a modifier to the current skill test, attack, or investigation."
+    },
+    "Forced Abilities": {
+      "usage_pattern": {
+        "ko": "<b>Forced</b> - X → <b>강제</b> - X",
+        "ja": "<b>Forced</b> - X → <b>強制</b> – X"
+      },
+      "classified_type": "grammar"
+    },
+    "Gains": {
+      "usage_pattern": {
+        "ko": "X gains Y → X는 Y를 획득합니다 / gain N resources → 자원을 N개 획득합니다",
+        "ja": "X gains Y → XはYを得る / gain N resources → リソーストークンをN 個得る"
+      },
+      "classified_type": "grammar"
+    },
+    "Heal": {
+      "usage_pattern": {
+        "ko": "Heal N damage and N horror → 피해 N과 공포 N을 회복합니다",
+        "ja": "Heal N damage and N horror → ダメージN 点と恐怖N 点を回復する"
+      }
+    },
+    "If": {
+      "usage_pattern": {
+        "ko": "If X, Y → X라면, Y / If you succeed → 성공하면, / If you fail → 실패하면, (조건절을 먼저, 주어는 생략)",
+        "ja": "If X, Y → Xの場合、Y / If you succeed → 成功の場合、 / If you fail → 失敗の場合、"
+      },
+      "classified_type": "grammar",
+      "definition": "Introduces a condition; an 'if' triggering condition resolves between 'when' and 'after' abilities with the same trigger."
+    },
+    "If able": {
+      "usage_pattern": {
+        "ko": "X, if able → (가능하다면) X",
+        "ja": "X, if able → 可能であればX"
+      },
+      "classified_type": "grammar",
+      "definition": "The effect resolves only as far as the game state allows."
+    },
+    "In Play": {
+      "usage_pattern": {
+        "ko": "X in play → 플레이 상태인 X (꾸밈말을 앞으로)",
+        "ja": "X in play → プレイ中のX"
+      },
+      "classified_type": "grammar"
+    },
+    "Insane": {
+      "usage_pattern": {
+        "ko": "You are driven insane → 당신은 미칩니다",
+        "ja": "You are driven insane → 君は発狂する"
+      }
+    },
+    "Instead": {
+      "usage_pattern": {
+        "ko": "Y instead. → 그 대신, Y / Y instead of X → X 대신 Y (instead를 효과 앞으로 옮긴다)",
+        "ja": "Y instead. → 代わりに、Y / Y instead of X → Xの代わりにY"
+      },
+      "classified_type": "grammar"
+    },
+    "Is connected to": {
+      "usage_pattern": {
+        "ko": "X is connected to Y → X는 Y로 이어져 있습니다",
+        "ja": "X is connected to Y → XはYと接続している"
+      },
+      "classified_type": "grammar",
+      "definition": "Defines a connection between locations in addition to printed connection icons."
+    },
+    "Killed": {
+      "usage_pattern": {
+        "ko": "You are killed → 당신은 사망합니다",
+        "ja": "You are killed → 君は死亡する"
+      }
+    },
+    "Leaves Play": {
+      "usage_pattern": {
+        "ko": "X leaves play → X가 플레이 영역에서 나갑니다",
+        "ja": "X leaves play → Xがプレイを離れる"
+      },
+      "classified_type": "grammar"
+    },
+    "Limits and Maximums": {
+      "usage_pattern": {
+        "ko": "(Limit once per round.) → (라운드당 1번 한정.) / Limit 1 per investigator → 조사자당 1장 한정 / (Max once per game.) → (게임당 최대 1번.)",
+        "ja": "(Limit once per round.) → (ラウンド毎に1 回まで) / Limit 1 per investigator → 探索者毎に1 枚まで / (Max once per game.) → (ゲーム毎に最大1 回まで)"
+      },
+      "classified_type": "grammar"
+    },
+    "May": {
+      "usage_pattern": {
+        "ko": "You may X → 당신은 X해도 됩니다",
+        "ja": "You may X → 君はXしても良い"
+      },
+      "classified_type": "grammar"
+    },
+    "Must": {
+      "usage_pattern": {
+        "ko": "X must Y → X는 Y해야 합니다 / must either Y or Z → Y하거나 Z해야 합니다",
+        "ja": "X must Y → XはYしなければならない / must either Y or Z → YするかZするかのどちらかを行わなければならない"
+      },
+      "classified_type": "grammar"
+    },
+    "Objective": {
+      "usage_pattern": {
+        "ko": "<b>Objective</b> - X → <b>목표</b> - X",
+        "ja": "<b>Objective</b> - X → <b>目的</b> – X"
+      },
+      "classified_type": "grammar",
+      "definition": "Describes what the investigators must do to advance the current act."
+    },
+    "Out of Play": {
+      "usage_pattern": {
+        "ko": "Set X aside, out of play → X를 비플레이 상태로 치워 둡니다",
+        "ja": "Set X aside, out of play → Xをプレイ外に脇に避けておく"
+      }
+    },
+    "Per Investigator": {
+      "usage_pattern": {
+        "ko": "N [per_investigator] → N [per_investigator] (기호는 그대로 둔다)",
+        "ja": "N [per_investigator] → N [per_investigator] (記号はそのまま)"
+      }
+    },
+    "Play": {
+      "usage_pattern": {
+        "ko": "Play X → X를 플레이합니다 / Play only during your turn → 당신의 차례 동안에만 플레이할 수 있습니다",
+        "ja": "Play X → Xをプレイする / Play only during your turn → 君のターンの間にのみプレイする"
+      },
+      "classified_type": "grammar"
+    },
+    "Put into Play": {
+      "usage_pattern": {
+        "ko": "Put X into play → X를 플레이 영역에 둡니다",
+        "ja": "Put X into play → Xをプレイに入れる"
+      },
+      "classified_type": "grammar"
+    },
+    "Ready": {
+      "usage_pattern": {
+        "ko": "Ready X → X를 준비시킵니다 / cannot ready → 준비 상태가 될 수 없습니다",
+        "ja": "Ready X → Xを待機状態にする / cannot ready → 待機状態にならない"
+      }
+    },
+    "Record in your Campaign Log": {
+      "usage_pattern": {
+        "ko": "Record in your Campaign Log that \"X.\" → 캠페인 기록지에 “X”라고 기록합니다.",
+        "ja": "Record in your Campaign Log that \"X.\" → キャンペーンログに『X』と記録する。"
+      },
+      "classified_type": "grammar",
+      "definition": "Writes the exact phrase into the Campaign Log for use in later scenarios."
+    },
+    "Remember \"X\"": {
+      "usage_pattern": {
+        "ko": "Remember that you \"X.\" → 당신은 “X”라고 기억합니다.",
+        "ja": "Remember that you \"X.\" → 君が『X』ことを覚えておくこと。"
+      },
+      "classified_type": "grammar"
+    },
+    "Reveal": {
+      "usage_pattern": {
+        "ko": "Reveal a chaos token → 혼돈 토큰을 1개 공개합니다 / reveal another (chaos) token → 다른 혼돈 토큰을 하나 더 공개합니다 / revealed location → 공개된 장소 / unrevealed → 미공개",
+        "ja": "Reveal a chaos token → カオストークンを1 個引く / reveal another (chaos) token → カオストークンをもう1 個引く / revealed location → 解明側のロケーション / unrevealed → 未解明"
+      },
+      "classified_type": "grammar",
+      "definition": "Turns a card or token face up so its information becomes known."
+    },
+    "Revelation": {
+      "usage_pattern": {
+        "ko": "<b>Revelation</b> - Put X into play in your threat area → <b>폭로</b> - X를 플레이 영역 중 당신의 위협 영역에 둡니다",
+        "ja": "<b>Revelation</b> - Put X into play in your threat area → <b>発覚</b> – Xを君の脅威エリアに置いてプレイに入れる"
+      },
+      "classified_type": "grammar"
+    },
+    "Search": {
+      "usage_pattern": {
+        "ko": "Search X for Y and draw it → X에서 Y를 찾아서 뽑습니다",
+        "ja": "Search X for Y and draw it → XからYを探し出して引く"
+      },
+      "classified_type": "grammar"
+    },
+    "Set Aside": {
+      "usage_pattern": {
+        "ko": "the set-aside X → 치워 두었던 X",
+        "ja": "the set-aside X → 脇に避けておいたX"
+      }
+    },
+    "Shroud": {
+      "usage_pattern": {
+        "ko": "X gets +N shroud → X는 +N 장막값을 얻습니다",
+        "ja": "X gets +N shroud → Xは隠伏値+N を得る"
+      },
+      "classified_type": "grammar",
+      "definition": "A location's shroud value is the difficulty of investigating it."
+    },
+    "Spend": {
+      "usage_pattern": {
+        "ko": "Spend N X: Y → X를 N개 소비합니다: Y",
+        "ja": "Spend N X: Y → XをN 個消費する: Y"
+      },
+      "classified_type": "grammar",
+      "definition": "Pays a cost by removing the stated tokens, resources, or actions."
+    },
+    "Succeed by": {
+      "usage_pattern": {
+        "ko": "If you succeed by N or more → 난이도를 넘어선 차이 N 이상으로 성공하면 / for each point you succeeded by → 난이도를 넘어선 차이마다",
+        "ja": "If you succeed by N or more → N 点以上の差で成功した場合 / for each point you succeeded by → 成功した1 点ごとに"
+      },
+      "classified_type": "grammar",
+      "definition": "The amount by which the modified skill value exceeds the test's difficulty."
+    },
+    "Take damage": {
+      "usage_pattern": {
+        "ko": "Take N damage → 피해를 N 받습니다",
+        "ja": "Take N damage → ダメージをN 点受ける"
+      },
+      "classified_type": "grammar"
+    },
+    "Take horror": {
+      "usage_pattern": {
+        "ko": "Take N horror → 공포를 N 받습니다",
+        "ja": "Take N horror → 恐怖をN 点受ける"
+      },
+      "classified_type": "grammar"
+    },
+    "Target": {
+      "usage_pattern": {
+        "ko": "target(s) as a token → 표적",
+        "ja": "target(s) as a token → 標的"
+      }
+    },
+    "Test": {
+      "usage_pattern": {
+        "ko": "Test [skill] (N) → [skill] (N)을/를 테스트합니다 / Test any skill (N) → 아무 능력 (N)을 테스트합니다",
+        "ja": "Test [skill] (N) → [skill](N)のスキルチェックを行う / Test any skill (N) → 任意のスキル(N)のスキルチェックを行う"
+      },
+      "classified_type": "grammar",
+      "definition": "Instructs an investigator to perform a skill test of the stated skill and difficulty."
+    },
+    "The Top Card of the [...] Deck": {
+      "usage_pattern": {
+        "ko": "the top card of the encounter deck → 조우 덱 맨 위 카드 1장",
+        "ja": "the top card of the encounter deck → 遭遇デッキの一番上のカード1 枚"
+      }
+    },
+    "Then": {
+      "usage_pattern": {
+        "ko": "X. Then, Y. → X. 그런 다음, Y.",
+        "ja": "X. Then, Y. → X。その後、Y。"
+      },
+      "classified_type": "grammar",
+      "definition": "The text after 'then' resolves only if the text before it resolved in full, and it takes timing priority over indirect consequences of the pre-then text."
+    },
+    "Unless": {
+      "usage_pattern": {
+        "ko": "X unless Y → (Y하지 않은 한) X / Y하지 않았다면, X",
+        "ja": "X unless Y → Yでない限りX"
+      },
+      "classified_type": "grammar",
+      "definition": "Makes an effect apply except when the stated condition is met."
+    },
+    "Until the end of": {
+      "usage_pattern": {
+        "ko": "Y until the end of the round → 이번 라운드가 끝날 때까지, Y (기간을 문장 앞으로)",
+        "ja": "Y until the end of the round → このラウンドが終わるまでの間、Y (期間を文の前に)"
+      },
+      "classified_type": "grammar",
+      "definition": "Establishes a lasting effect that expires at the stated timing point."
+    },
+    "Up to": {
+      "usage_pattern": {
+        "ko": "up to N → 최대 N(까지)",
+        "ja": "up to N → N まで"
+      },
+      "classified_type": "grammar",
+      "definition": "Sets an upper bound; any amount from zero to the stated number may be chosen."
+    },
+    "Uses (X \"type\")": {
+      "usage_pattern": {
+        "ko": "Uses (4 charges) → 사용(충전 4회) / Uses (X secrets) → 사용(비밀 X개)",
+        "ja": "Uses (4 charges) → 使用(チャージ 4) / Uses (X secrets) → 使用(秘密 X)"
+      }
+    },
+    "Vengeance X": {
+      "usage_pattern": {
+        "ko": "Vengeance X → 복수 X점 (승점 더미의 복수 점수)",
+        "ja": "Vengeance X → 復讐ポイント X 点"
+      }
+    },
+    "Victory X": {
+      "usage_pattern": {
+        "ko": "<b>Victory 1</b> → <b>승점 1점</b>",
+        "ja": "<b>Victory 1</b> → <b>勝利ポイント 1 点</b>"
+      },
+      "classified_type": "grammar",
+      "definition": "Cards with Victory X are placed in the victory display when defeated and award X experience."
+    },
+    "When": {
+      "usage_pattern": {
+        "ko": "When X: Y → X할 때: Y (would가 있으면 '~하려 할 때')",
+        "ja": "When X: Y → Xする時に: Y (wouldがあれば「Xしようとする時に」)"
+      },
+      "classified_type": "grammar"
+    },
+    "Would": {
+      "usage_pattern": {
+        "ko": "When X would Y: Z → X가 Y하려 할 때: Z",
+        "ja": "When X would Y: Z → XがYしようとする時に: Z"
+      },
+      "classified_type": "grammar",
+      "definition": "Marks a triggering condition that resolves before abilities with the same trigger that lack 'would'; usually paired with a replacement effect."
+    },
+    "X is the number of": {
+      "usage_pattern": {
+        "ko": "X is the number of Y → X는 Y의 장수/개수입니다 (카드는 장수, 토큰은 개수)",
+        "ja": "X is the number of Y → X はYの数"
+      },
+      "classified_type": "grammar",
+      "definition": "Defines the value of X for the ability."
+    },
+    "Look at": {
+      "usage_pattern": {
+        "ko": "look at the top N cards of X → X 맨 위 카드 N장을 확인해 봅니다 (찾기가 아니다. 옛 카드의 '보다'도 같은 뜻)",
+        "ja": "look at the top N cards of X → Xの上からN 枚のカードを見る (探し出すのではない)"
+      },
+      "classified_type": "grammar",
+      "definition": "Looking at cards reveals them only to that player; it is not a search. (정오표·규칙 보충 해설 2.13)"
+    },
+    "Take an action": {
+      "usage_pattern": {
+        "ko": "take an X action → X 행동을 수행합니다 (행동을 얻어 바로 소비한다)",
+        "ja": "take an X action → Xアクションを行う (アクションを得てすぐ使う)"
+      },
+      "classified_type": "grammar",
+      "definition": "Taking an action spends an action and follows all normal rules for actions (provokes attacks of opportunity, counts toward actions taken). (규칙 보충 해설 2.19)"
+    },
+    "Perform": {
+      "usage_pattern": {
+        "ko": "perform an X action/ability → X 행동/기능을 실시합니다; X actions you perform → 당신이 실시하는 X 행동",
+        "ja": "perform an X action/ability → Xアクション/能力を行う; X actions you perform → 君が行うXアクション"
+      },
+      "classified_type": "grammar",
+      "definition": "Performing or resolving an action resolves its effect without taking (spending) an action, unless the card says to take it. (정오표 '행동의 수행과 실시', 규칙 보충 해설 2.19)"
+    },
+    "Another": {
+      "usage_pattern": {
+        "ko": "another investigator/enemy → 다른 조사자/적 (a different X는 '또 다른 X')",
+        "ja": "another investigator/enemy → 他の探索者/敵 (a different X は「別のX」)"
+      },
+      "classified_type": "grammar"
+    },
+    "Investigators may, as a group, spend the requisite number of clues": {
+      "usage_pattern": {
+        "ko": "<b>Objective</b> - ..., investigators at X may, as a group, spend the requisite number of clues to advance → <b>목표</b> - ..., ‘X’에 있는 조사자들은 함께 요구수량만큼 단서를 모아 소비함으로써 이번 주요목적을 진행해도 됩니다 (정오표 01109)",
+        "ja": "<b>Objective</b> - ..., investigators at X may, as a group, spend the requisite number of clues to advance → <b>目的</b> – ...、Xに居る探索者たちは、グループとして必要な数のクルートークンを消費することで進めても良い"
+      },
+      "classified_type": "grammar"
+    },
+    "Engage Action": {
+      "match_variants": [
+        "engage"
+      ],
+      "usage_pattern": {
+        "ko": "<b>Engage.</b> → <b>교전.</b> / engage X → X와 교전합니다",
+        "ja": "<b>Engage.</b> → <b>交戦アクション。</b> / engage X → Xと交戦する"
+      }
+    },
+    "Evade Action": {
+      "match_variants": [
+        "evade"
+      ],
+      "usage_pattern": {
+        "ko": "take an evade action → 회피 행동을 수행합니다",
+        "ja": "take an evade action → 回避アクションを行う"
+      }
+    },
+    "Fight Action": {
+      "match_variants": [
+        "fight"
+      ],
+      "usage_pattern": {
+        "ko": "<b>Fight.</b> → <b>전투.</b> / take a fight action → 전투 행동을 수행합니다",
+        "ja": "<b>Fight.</b> → <b>戦闘アクション。</b> / take a fight action → 戦闘アクションを行う"
+      }
+    },
+    "Move Action": {
+      "match_variants": [
+        "move"
+      ],
+      "usage_pattern": {
+        "ko": "<b>Move.</b> → <b>이동.</b> / move to X → X로 이동합니다 / take a move action → 이동 행동을 수행합니다",
+        "ja": "<b>Move.</b> → <b>移動アクション。</b> / move to X → Xに移動する / take a move action → 移動アクションを行う"
+      }
+    },
+    "Resolve": {
+      "usage_pattern": {
+        "ko": "resolve X → X를 해결합니다 / resolve its effects → 그 효과를 해결합니다",
+        "ja": "resolve X → Xを解決する / resolve its effects → その効果を解決する"
+      },
+      "classified_type": "grammar",
+      "definition": "To resolve an ability or effect is to carry out its instructions."
+    },
+    "Empty Location": {
+      "match_variants": [
+        "empty"
+      ]
+    },
+    "Spawn": {
+      "usage_pattern": {
+        "ko": "Spawn X at Y → X를 Y에 출현시킵니다 / X spawns at Y → X가 Y에 출현합니다",
+        "ja": "Spawn X at Y → XをYに出現させる / X spawns at Y → XがYに出現する"
+      },
+      "classified_type": "grammar"
+    },
+    "Upgrade": {
+      "usage_pattern": {
+        "ko": "upgrade X → X를 향상시킵니다 / upgrade X to its advanced version → X를 강화된 X로 향상시킵니다",
+        "ja": "upgrade X → Xをアップグレードする / upgrade X to its advanced version → Xを強化版にアップグレードする"
+      },
+      "classified_type": "grammar",
+      "definition": "When purchasing a higher level version of a card with the same title, an investigator may upgrade that card by paying only the difference in experience (to a minimum of 1) between the two cards and removing the lower level version from their deck."
+    },
+    "Replace": {
+      "usage_pattern": {
+        "ko": "Replace X with Y → X를 Y로 대체합니다",
+        "ja": "Replace X with Y → XをYと置き換える"
+      },
+      "classified_type": "grammar",
+      "definition": "To replace X with Y is to remove X and use Y in its place (for example, an act or agenda card swapped for a new version)."
+    },
+    "Horror": {
+      "usage_pattern": {
+        "ko": "take X horror → 공포를 X 받습니다 / heal X horror → 공포를 X 회복합니다",
+        "ja": "take X horror → 恐怖をX 点受ける / heal X horror → 恐怖をX 点回復する"
+      }
+    },
+    "Fast": {
+      "usage_pattern": null
+    },
+    "Investigator Deck": {
+      "usage_pattern": null
+    },
+    "Myriad": {
+      "usage_pattern": null
+    },
+    "Classes": {
+      "usage_pattern": null
+    },
+    "Arcane slot": {
+      "usage_pattern": {
+        "ko": "X arcane slots → 마법 슬롯 X칸",
+        "ja": "X arcane slots → 魔術スロットX 個"
+      }
+    },
+    "Qualifiers": {
+      "usage_pattern": null
+    },
+    "Threat Area": {
+      "usage_pattern": {
+        "ko": "put X into play in your threat area → X를 플레이 영역 중 당신의 위협 영역에 둡니다",
+        "ja": "put X into play in your threat area → Xを君の脅威エリアに置いてプレイに入れる"
+      }
+    },
+    "You": {
+      "usage_pattern": null
+    },
+    "Difficulty (skill tests)": {
+      "usage_pattern": {
+        "ko": "Test [skill] (X) → [skill] (X)를 테스트합니다 / +N difficulty → +N 난이도 (조사는 '을/를'을 아이콘 뒤 숫자에 맞춘다)",
+        "ja": "Test [skill] (X) → [skill](X)のスキルチェックを行う / +N difficulty → 難易度+N"
+      }
+    },
+    "Draw Action": {
+      "usage_pattern": {
+        "ko": "take a draw action → 카드 뽑기 행동을 수행합니다",
+        "ja": "take a draw action → カードを引くアクションを行う"
+      }
+    },
+    "Attach To": {
+      "usage_pattern": {
+        "ko": "Attach to X → X에 부착합니다",
+        "ja": "Attach to X → Xにアタッチする"
+      }
+    },
+    "Haunted": {
+      "usage_pattern": {
+        "ko": "resolve each haunted ability on X → X의 ‘신들린’ 기능을 모두 해결합니다 / Haunted - X → 신들린 - X",
+        "ja": "resolve each haunted ability on X → Xの全ての憑依効果を解決する / Haunted - X → 憑依 – X"
+      }
+    },
+    "Seal": {
+      "usage_pattern": {
+        "ko": "seal X → X를 봉인합니다",
+        "ja": "seal X → Xを封印する"
+      }
+    },
+    "Immune": {
+      "usage_pattern": {
+        "ko": "X is immune to Y → X는 Y에 면역입니다",
+        "ja": "X is immune to Y → XはYに耐性を持つ"
+      }
+    },
+    "Self-Referential Text": {
+      "usage_pattern": {
+        "ko": "this card → 이 카드 / X (its own title) → ‘X’ (카드가 자기 이름을 가리키면 이름에 작은따옴표)",
+        "ja": "this card → このカード / X (its own title) → X (カードが自分の名前を指す時は原文どおり名前で書く)"
+      }
+    },
+    "Concealed X": {
+      "usage_pattern": null
+    },
+    "Trauma": {
+      "usage_pattern": {
+        "ko": "suffer X physical trauma → 육체적 트라우마를 X 겪습니다 / suffer X mental trauma → 정신적 트라우마를 X 겪습니다",
+        "ja": "suffer X physical trauma → 身体的トラウマをX 点負う / suffer X mental trauma → 精神的トラウマをX 点負う"
+      }
+    },
+    "Evade": {
+      "usage_pattern": {
+        "ko": "<b>Evade.</b> → <b>회피.</b> / evade X → X를 회피합니다",
+        "ja": "<b>Evade.</b> → <b>回避アクション。</b> / evade X → Xを回避する"
+      }
+    },
+    "Defeat by Card Ability": {
+      "usage_pattern": {
+        "ko": "X is defeated by Y → X가 Y(으)로 쓰러집니다",
+        "ja": "X is defeated by Y → XがYによって倒される"
+      }
+    },
+    "Explore": {
+      "usage_pattern": {
+        "ko": "<b>Explore.</b> → <b>탐사.</b>",
+        "ja": "<b>Explore.</b> → <b>探検アクション。</b>"
+      }
+    },
+    "Copy": {
+      "usage_pattern": {
+        "ko": "N copies of X → X 사본 N장",
+        "ja": "N copies of X → XのコピーN 枚"
+      }
+    },
+    "Cancel": {
+      "usage_pattern": {
+        "ko": "Cancel X → X를 취소합니다",
+        "ja": "Cancel X → Xをキャンセルする"
+      }
+    },
+    "Unique": {
+      "usage_pattern": {
+        "ko": "unique X → 고유 X",
+        "ja": "unique X → ユニークなX"
+      }
+    },
+    "Resources": {
+      "usage_pattern": {
+        "ko": "pay N resources → 자원을 N개 지불합니다",
+        "ja": "pay N resources → リソーストークンをN 個支払う"
+      }
+    },
+    "Bonded": {
+      "usage_pattern": null
+    },
+    "Event Cards": {
+      "usage_pattern": {
+        "ko": "Play X → X를 플레이합니다",
+        "ja": "Play X → Xをプレイする"
+      }
+    },
+    "Victory Points": {
+      "usage_pattern": null
+    },
+    "Your": {
+      "usage_pattern": null
+    },
+    "Swarming X": {
+      "usage_pattern": null
+    },
+    "Deckbuilding": {
+      "usage_pattern": null
+    },
+    "Priority of Simultaneous Resolution": {
+      "usage_pattern": {
+        "ko": "at the same time → 동시에",
+        "ja": "at the same time → 同時に"
+      }
+    },
+    "Doom": {
+      "usage_pattern": {
+        "ko": "place N doom on X → X에 파멸을 N개 놓습니다",
+        "ja": "place N doom on X → Xに破滅トークンをN 個置く"
+      }
+    },
+    "Action Designators": {
+      "usage_pattern": null
+    },
+    "Mental Trauma": {
+      "usage_pattern": {
+        "ko": "suffer N mental trauma → 정신적 트라우마를 N 겪습니다",
+        "ja": "suffer N mental trauma → 精神的トラウマをN 点負う"
+      }
+    },
+    "In Player Order": {
+      "usage_pattern": {
+        "ko": "In player order, X → 플레이어 순서대로, X",
+        "ja": "In player order, X → プレイヤーの順番で、X"
+      }
+    },
+    "Killed Investigators": {
+      "usage_pattern": {
+        "ko": "X is killed → X는 사망합니다",
+        "ja": "X is killed → Xは死亡する"
+      }
+    },
+    "Experience": {
+      "usage_pattern": {
+        "ko": "earn N (bonus) experience → 경험치를 (추가로) N 얻습니다 / Each investigator earns N bonus experience → 모든 조사자는 경험치를 추가로 N씩 얻습니다",
+        "ja": "earn N (bonus) experience → 経験値を(追加で)N 点得る / Each investigator earns N bonus experience → 各探索者は追加の経験値をN 点得る"
+      }
+    },
+    "Keys (Scarlet Keys)": {
+      "usage_pattern": null
+    },
+    "Downgrade": {
+      "usage_pattern": {
+        "ko": "downgrade X → X를 약화시킵니다 / downgrade X to its original version → X를 기존 X로 약화시킵니다",
+        "ja": "downgrade X → Xをダウングレードする / downgrade X to its original version → Xを元の版にダウングレードする"
+      },
+      "classified_type": "grammar",
+      "definition": "To downgrade a card is to replace its advanced version with its original version (the reverse of upgrading to an advanced version)."
+    },
+    "Play Area": {
+      "usage_pattern": {
+        "ko": "put X into play → X를 플레이 영역에 둡니다 / your play area → 당신의 플레이 영역",
+        "ja": "put X into play → Xをプレイに入れる / your play area → 君のプレイエリア"
+      },
+      "classified_type": "grammar",
+      "definition": "When you play an asset, it is placed in your play area. Generally, assets remain in play unless discarded by a card ability or game step."
+    },
+    "+X fight": {
+      "usage_pattern": {
+        "ko": "X gets +N fight → X는 +N 전투값을 얻습니다 / X's fight → X의 전투값",
+        "ja": "X gets +N fight → Xは戦闘値+N を得る / X's fight → Xの戦闘値"
+      },
+      "classified_type": "grammar",
+      "definition": "An enemy's fight value is the base difficulty of skill tests to attack it. Official Korean: 전투값 (not 전투, which is the Fight action)."
+    },
+    "+X evade": {
+      "usage_pattern": {
+        "ko": "X gets +N evade → X는 +N 회피값을 얻습니다 / X's evade → X의 회피값",
+        "ja": "X gets +N evade → Xは回避値+N を得る / X's evade → Xの回避値"
+      },
+      "classified_type": "grammar",
+      "definition": "An enemy's evade value is the base difficulty of skill tests to evade it. Official Korean: 회피값 (not 회피, which is the Evade action)."
+    }
+  },
+  "example_regex": {
+    "Exhaust, Exhausted": "\\b[Ee]xhaust",
+    "Ready": "\\b[Rr]eady\\b",
+    "Defeat": "\\bdefeat",
+    "Different": "\\bdifferent\\b",
+    "Draw X card(s)": "\\b[Dd]raw \\d+ cards?\\b",
+    "The Top Card of the [...] Deck": "\\btop card of\\b",
+    "Vengeance X": "\\bVengeance \\d",
+    "Uses (X \"type\")": "\\bUses \\(\\d",
+    "Remember \"X\"": "\\b[Rr]emember that\\b",
+    "\"As if...\"": "\\bas if\\b",
+    "Would": "\\bwould\\b",
+    "If": "(^|[.:] )If\\b",
+    "Each investigator": "\\b[Ee]ach investigator\\b",
+    "Until the end of": "\\buntil the end of\\b",
+    "For this skill test": "\\bfor this (skill )?test\\b",
+    "Succeed by": "\\bsucceed(ed)? by\\b",
+    "Fail by": "\\bfail(ed)? by\\b",
+    "Test": "\\bTest \\[\\w+\\] \\(\\d+\\)",
+    "Either ... or": "\\beither\\b[^.]*\\bor\\b",
+    "X is the number of": "\\bX is the number of\\b",
+    "Victory X": "\\bVictory \\d",
+    "Take damage": "\\b[Tt]ake \\d+ damage\\b",
+    "Take horror": "\\b[Tt]ake \\d+ horror\\b",
+    "Deal damage": "\\b[Dd]eal \\d+ damage\\b",
+    "Deal horror": "\\b[Dd]eal \\d+ horror\\b",
+    "Forced Abilities": "<b>Forced</b>",
+    "Revelation": "<b>Revelation</b>",
+    "Objective": "<b>Objective</b>",
+    "Discover": "\\b[Dd]iscover \\d+ clue",
+    "Spend": "\\b[Ss]pend \\d+",
+    "Commit": "\\bcommit",
+    "Limits and Maximums": "\\(Limit (once|twice) per",
+    "Additional Cost": "\\b[Aa]s an additional cost\\b",
+    "Concealed X": "\\b[Cc]oncealed\\b",
+    "Swarming X": "\\b[Ss]warming\\b",
+    "Automatic Success": "\\bautomatically succeed",
+    "Automatic Failure": "\\bautomatically fail",
+    "Removed from Game": "\\bremove[d]? [^.]{0,40}from the game\\b"
+  }
+}

@@ -1,0 +1,19 @@
+[
+ {
+  "id": "3929e5c0-0e0d-51d6-bfe9-9b76ca91cfd7",
+  "source_lang": "en",
+  "source_text": "The most merciful thing in the world, I think, is the inability of the human mind to correlate all its contents.\n– H. P. Lovecraft, \"The Call of Cthulhu\"",
+  "translations": {
+   "en": "The most merciful thing in the world, I think, is the inability of the human mind to correlate all its contents.\n– H. P. Lovecraft, \"The Call of Cthulhu\"",
+   "ko": "“세상에서 가장 자비로운 일은, 인간의 정신이 그 모든 내용을 연관 지어 생각할 수 없다는 점이라고 생각한다.”\n– H. P. 러브크래프트, “크툴루의 부름”"
+  },
+  "metadata": {
+   "source_key": "rule_reference",
+   "section": "The_Thing_That_Should_Not_Be",
+   "en_index": 0,
+   "tgt_index": 0,
+   "score": 0.6257,
+   "classes": []
+  }
+ }
+]

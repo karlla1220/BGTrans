@@ -1,0 +1,19 @@
+# @package _global_
+
+# Local LM Studio Configuration
+# All LMs use the same local LM Studio instance
+
+llm:
+  # Translation LM
+  translate:
+    model_id: ${common.lm_studio_model}
+    api_key: ${common.lm_studio_key}
+    base_url: ${common.lm_studio_url}
+    temperature: 0.9
+    max_tokens: ${common.default_max_tokens}
+
+  # Optimizer LM (optional)
+BASE_URL: ${common.lm_studio_url}
+API_KEY: ${common.lm_studio_key}
+MODEL_NAME: ${common.lm_studio_model}
+OUTPUT_MAX_TOKENS: ${common.default_max_tokens}

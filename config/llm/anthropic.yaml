@@ -1,0 +1,18 @@
+# @package _global_
+
+# Anthropic direct API. Model from ANTHROPIC_MODEL (default claude-sonnet-5-5),
+# key from ANTHROPIC_API_KEY. temperature is null: Claude 5 models reject it. e.g. `ANTHROPIC_MODEL=anthropic/claude-haiku-5-5`.
+# reasoning_effort: effort per role (pydantic-ai `thinking` -> output_config.effort; Sonnet 5.5 default is high).
+# fallback_model_id: the model that answers when Claude refuses (safety classifier, finish_reason content_filter);
+# 2026-12-05 the reversed-word flavor of 04317 was refused as 'bio' by claude-sonnet-5-5 and claude-sonnet-5.
+
+llm:
+  translate:
+    model_id: ${common.anthropic_model}
+    api_key: ${common.anthropic_key}
+    base_url: null
+    temperature: null
+    max_tokens: 32768  # 대체 모델(Gemini)이 effort high에서 생각만으로 8192를 다 썼다(2026-12-05). 쓴 만큼만 과금된다
+    reasoning_effort: medium  # 2026-12-05 effort 비교: low·medium·high 품질 같음, 비용 차이 작음. medium으로 정함
+    fallback_model_id: ${common.fallback_model}
+    fallback_api_key: ${common.gemini_api_key}

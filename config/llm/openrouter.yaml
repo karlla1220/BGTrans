@@ -1,0 +1,17 @@
+# @package _global_
+
+# OpenRouter (pydantic-ai OpenRouterModel), key from OPENROUTER_API_KEY.
+# Gemma 4 31B. Providers serve it at different quantizations, so routing is pinned to one bf16 endpoint
+# with no fallback: a request fails rather than land on another quantization.
+
+llm:
+  translate:
+    model_id: openrouter/google/gemma-4-31b-it
+    api_key: ${common.openrouter_key}
+    base_url: null
+    temperature: null
+    max_tokens: 32768
+    extra_body:
+      provider:
+        only: [open-inference/bf16]
+        allow_fallbacks: false

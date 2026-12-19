@@ -1,0 +1,19 @@
+# CLI command: translate (JSONL workflow)
+# Translate items from file and store results in JSONL
+
+command: translate
+
+# Common fields (for compatibility with other commands)
+input: ???  # Required: path to source file
+reference: null
+
+# JSONL workflow specific fields
+dataset_type: null  # Optional: 'cards', 'story', 'locale', or null to infer
+output_jsonl: null  # Optional: path to output JSONL
+resume: true  # Skip already translated items (for crash recovery)
+fields: all  # all | names (이름 칸만: 모든 문서의 카드 이름을 먼저 번역해 서로 넘기려고)
+names_from: null  # 다른 문서의 결과 JSONL(파일 또는 폴더) 목록. 그 이름 칸 번역을 이 문서의 카드 이름 바탕으로 쓴다
+order: card  # card: 카드마다 모든 칸(이름 칸들 먼저) | card_side: 카드마다 면 순서(뒷면 이름은 앞면 뒤) | field: 모든 카드의 이름 → 앞면 → … → 뒷면 플레이버 (cards만)
+output_dir: null  # cli.input이 폴더일 때 결과 폴더(문서마다 <이름>.jsonl)
+workers: 1  # cli.input이 폴더일 때 동시에 번역할 문서 수(문서 안은 순서대로)
+glob: null  # cli.input이 폴더일 때 문서 찾는 패턴(기본 *.json, 예 */input/*.json). 결과는 같은 상대 경로

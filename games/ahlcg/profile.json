@@ -1,0 +1,16 @@
+{
+  "game_id": "ahlcg",
+  "game_name": "Arkham Horror: The Card Game",
+  "genre_tone": "1920s Lovecraftian cosmic horror & investigative mystery",
+  "default_register": "formal, weighty, and atmospheric prose for narrative/flavor; dry, unambiguous rules register for mechanics",
+  "register_by_lang": {
+    "ko": "Korean official style. Use the formal declarative -ㅂ니다/-습니다 ending consistently for rules text, scenario instructions, and all narrative prose (campaign/story text, act/agenda/location/encounter flavor and back text narrated to the investigators, e.g. '당신은 ~을 발견합니다.', '~할 것입니다.'). Never mix in the plain -다 ending within narration. Only quoted speech, letters, and epigraph-style card quotes keep the voice of their speaker (plain or spoken endings are fine there). Quoted speech is spoken aloud: use a spoken ending that fits the speaker (e.g. -어요/-ㅂ니다, or plain speech for a rough or intimate speaker), even when the line is terse or fragmentary. Never use the memo-style nominal endings -음/-함 (e.g. '여전함', '횡설수설함') in speech or narration; keep them only when the source is itself a written note, log or list.",
+    "ja": "Japanese, following the established Japanese community card translation (the only Japanese reference). Rules text and scenario instructions use the plain declarative だ/である style with dictionary-form verbs (e.g. 'リソーストークンを1 個得る。', 'このロケーションを解明側にする。'); 'may' is 〜しても良い, 'cannot' is 〜することができない. Address the investigator/player as 君. Counters: tokens 個 (クルートークンを1 個), damage and horror 点 (ダメージ1 点), cards 枚. Narrative prose (story, flavor, act/agenda/location text read to the investigators) is literary plain style (だ・である調), also addressing the reader as 君. Quoted speech goes in 「」 and keeps the voice of its speaker. Use full-width Japanese punctuation (、。「」『』) in Japanese sentences. Do not add the English original after names, traits or keywords yourself; it is added automatically."
+  },
+  "term_scope": {
+    "proper_noun": [
+      "encounter_code",
+      "pack_code"
+    ]
+  }
+}

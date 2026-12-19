@@ -1,0 +1,90 @@
+[
+  {
+    "id": "00224da2-8c55-587d-bdef-54cd0d631a8f",
+    "source_lang": "en",
+    "source_text": "The Servant Unleashed",
+    "translations": {
+      "en": "The Servant Unleashed",
+      "ko": [
+        "풀려난 하수인",
+        "__CURATED__"
+      ],
+      "ja": [
+        "放たれた下僕",
+        "__CURATED__"
+      ]
+    },
+    "metadata": {
+      "category": "card_name",
+      "code": "12111",
+      "type_code": "act",
+      "is_unique": false,
+      "side": "back",
+      "pack_code": "core_2026",
+      "source_key": "back_name",
+      "generated": {
+        "ko": {
+          "model": "claude-opus-5-5",
+          "best": "풀려난 하수인",
+          "confidence": "certain",
+          "candidates": [
+            {
+              "term": "풀려난 하수인",
+              "reason": "같은 묶음의 '불꽃의 하수인'과 맞춰 'Servant'를 '하수인'으로 통일했습니다."
+            }
+          ]
+        },
+        "ja": {
+          "model": "claude-haiku-5-5 (effort high), BGTrans names pass",
+          "first_cycle": "core_ch2",
+          "alternatives": null
+        }
+      },
+      "ja_source": "bgtrans_haiku"
+    }
+  },
+  {
+    "id": "00419abe-94b7-5497-858f-518ae98eb6eb",
+    "source_lang": "en",
+    "source_text": "Ritual Site Tothis",
+    "translations": {
+      "en": "Ritual Site Tothis",
+      "ko": [
+        "의식 장소 토시스",
+        "__CURATED__"
+      ],
+      "ja": [
+        "儀式の場 トーティス",
+        "__CURATED__"
+      ]
+    },
+    "metadata": {
+      "category": "card_name",
+      "code": "72031",
+      "type_code": "location",
+      "is_unique": false,
+      "side": "front",
+      "pack_code": "film_fatale",
+      "source_key": "name",
+      "generated": {
+        "ko": {
+          "model": "claude-opus-5-5",
+          "best": "의식 장소 토시스",
+          "confidence": "certain",
+          "candidates": [
+            {
+              "term": "의식 장소 토시스",
+              "reason": "기존 번역 '의식 장소'에 Tothis의 음차를 붙여 '토시스 황무지'와 일관되게 했습니다."
+            }
+          ]
+        },
+        "ja": {
+          "model": "claude-haiku-5-5 (effort high), BGTrans names pass",
+          "first_cycle": "side_stories",
+          "alternatives": null
+        }
+      },
+      "ja_source": "bgtrans_haiku"
+    }
+  }
+]

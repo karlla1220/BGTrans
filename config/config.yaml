@@ -1,0 +1,37 @@
+defaults:
+  - llm: anthropic
+  - rag: default
+  - paths: default
+  - cache: default
+  - logging: default
+  - cli: default
+  - _self_
+
+# 쓸 게임 팩(games/<game>/: 프로필, 게임 전용 지침, 사람이 정한 데이터)
+game: ${oc.env:BGTRANS_GAME,ahlcg}
+# 대상 언어. 공용 DB와 언어별 생성물은 언어마다 따로 둔다($DATA/lancedb/<lang>, generated/<이름>/<lang>)
+lang: ko
+
+# Tier 2 조각 선택: 조각 머리말의 질문을 Gemini Decision 2에 묻는다(experiments/decision2_fragment_selection/)
+selector:
+  model_id: ${oc.env:BGTRANS_SELECTOR_MODEL,gemini-decision-2}
+  api_key: ${common.gemini_api_key}
+  price_per_mtok_input: 0.10  # 2026-12-18 Gemini Decisions API 가격(출력 무료)
+
+common:
+  default_max_tokens: 8192
+  gemini_model: ${oc.env:GEMINI_MODEL,gemini/gemini-3.8-flash}
+  gemini_api_key: ${oc.env:GEMINI_API_KEY,test-api-key}
+  # 거절(안전 분류기·content_filter) 때 답할 모델. 번역 모델과 관계없이 하나로 둔다(2026-12-05 결정)
+  fallback_model: ${oc.env:BGTRANS_FALLBACK_MODEL,gemini/gemini-4-hydrogen}
+  anthropic_model: ${oc.env:ANTHROPIC_MODEL,anthropic/claude-sonnet-5-5}
+  anthropic_key: ${oc.env:ANTHROPIC_API_KEY,test-api-key}
+  openrouter_key: ${oc.env:OPENROUTER_API_KEY,test-api-key}
+  openrouter_url: ${oc.env:OPENROUTER_BASE_URL,https://openrouter.ai/api/v1}
+  lm_studio_model: ${oc.env:LM_STUDIO_MODEL,local-model}
+  lm_studio_key: ${oc.env:LM_STUDIO_API_KEY,lm-studio}
+  lm_studio_url: ${oc.env:LM_STUDIO_BASE_URL,http://127.0.0.1:1234/v1}
+  vllm_model: ${oc.env:VLLM_MODEL,openai/qwen3.8-flash-next}
+  vllm_key: ${oc.env:VLLM_API_KEY,EMPTY}
+  vllm_url: ${oc.env:VLLM_BASE_URL,http://localhost:8000/v1}
+  vllm_max_tokens: 16384

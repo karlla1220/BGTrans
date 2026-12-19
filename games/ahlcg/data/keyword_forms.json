@@ -1,0 +1,84 @@
+{
+ "_about": "능력 키워드 번역 형태(사람 결정분). 키워드 목록과 번역은 ability_keywords.json, 여기는 형태 규칙: Uses 단위, 본문 속 언급, 굵은 능력 표지.",
+ "uses_units": {
+  "_about": "Uses (N 종류) → 언어별 단위 틀(N 자리에 숫자). ko: TM 실제 번역의 최빈값. ja: 팬 번역 PDF 표기(チャージ·弾薬·秘密·サプライ·笛·試行), 나머지는 Claude가 정함(2026-12-07). 단위 없는 언어는 `사용(N 종류)` 꼴을 번역 모델에 맡긴다.",
+  "ko": {
+   "charges": "충전 N회",
+   "charge": "충전 N회",
+   "ammo": "탄약 N발",
+   "shell": "대구경탄 N발",
+   "secrets": "비밀 N개",
+   "supplies": "소모품 N개",
+   "resources": "자원 N개",
+   "offerings": "공물 N개",
+   "leylines": "지맥 N개",
+   "evidence": "증거 N개",
+   "keys": "열쇠 N개",
+   "leads": "실마리 N개",
+   "time": "시간 N개",
+   "aether": "에테르 N개",
+   "durability": "내구도 N회",
+   "whistles": "호각 N개",
+   "inspiration": "영감 N회",
+   "bounties": "현상금 N개",
+   "tries": "시도 N회"
+  },
+  "ja": {
+   "charges": "チャージ N",
+   "charge": "チャージ N",
+   "ammo": "弾薬 N",
+   "shell": "砲弾 N",
+   "secrets": "秘密 N",
+   "supplies": "サプライ N",
+   "resources": "リソース N",
+   "offerings": "供物 N",
+   "leylines": "霊脈 N",
+   "evidence": "証拠 N",
+   "keys": "鍵 N",
+   "leads": "手掛かり N",
+   "time": "時間 N",
+   "aether": "エーテル N",
+   "durability": "耐久 N",
+   "whistles": "笛 N",
+   "inspiration": "霊感 N",
+   "bounties": "賞金 N",
+   "tries": "試行 N"
+  },
+  "zh-cn": {},
+  "zh": {}
+ },
+ "in_text": {
+  "_about": "본문에서 키워드를 가리키는 표현",
+  "the X keyword": "‘X’ 키워드",
+  "gains X": "‘X’ 키워드를 획득합니다",
+  "loses the X keyword(s)": "‘X’ 키워드를 잃습니다"
+ },
+ "bold_abilities": {
+  "_about": "굵은 글씨 능력 표지(문형 사양 statement_patterns.json과 같다)",
+  "<b>Forced</b> -": "<b>강제</b> -",
+  "<b>Revelation</b> -": "<b>폭로</b> -",
+  "<b>Objective</b> -": "<b>목표</b> -",
+  "<b>Spawn</b> -": "<b>출현</b> -",
+  "<b>Prey</b> -": "<b>먹잇감</b> -",
+  "<b>Shift</b> -": "<b>변환</b> -"
+ },
+ "number_forms": {
+  "_about": "숫자형 키워드(form=number) 틀. {kw}=키워드 번역, {n}=숫자. 없으면 _default. ability_keywords.json의 note를 옮겼다. 언어별. ja는 팬 번역 표기 `勝利ポイント 1 点`. zh·zh-cn은 공식 표기처럼 붙여 쓴다(團塊3).",
+  "ko": {
+   "_default": "{kw} {n}",
+   "Victory": "{kw} {n}점",
+   "Vengeance": "{kw} {n}점"
+  },
+  "ja": {
+   "_default": "{kw} {n}",
+   "Victory": "{kw} {n} 点",
+   "Vengeance": "{kw} {n} 点"
+  },
+  "zh-cn": {
+   "_default": "{kw}{n}"
+  },
+  "zh": {
+   "_default": "{kw}{n}"
+  }
+ }
+}

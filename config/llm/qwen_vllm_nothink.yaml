@@ -1,0 +1,12 @@
+# @package _global_
+
+# Same vLLM server as qwen_vllm, with Qwen thinking disabled on every LM.
+# Translation gets enough retrieved context that thinking may be unnecessary;
+# S3 compares this preset against qwen_vllm.
+
+defaults:
+  - qwen_vllm
+
+llm:
+  translate:
+    extra_body: {chat_template_kwargs: {enable_thinking: false}}

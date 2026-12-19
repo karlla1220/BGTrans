@@ -1,0 +1,15 @@
+{
+ "encoders": "dense nvidia/Nemotron-3.5-Embed-8B-BF16 @781e779e, late interaction vultr/VultronRetrieverPrime-Qwen3.5-8B-v2 @0c37c703 (2026-12-18)",
+ "lang": "ko",
+ "queries": 300,
+ "thresholds": {
+  "keyword": 3.0,
+  "game_term": 2.5,
+  "rules": 0.35
+ },
+ "pass_rate": {
+  "keyword": 0.45466666666666666,
+  "game_term": 0.5693333333333334,
+  "rules": 0.41
+ }
+}

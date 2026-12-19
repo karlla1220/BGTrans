@@ -1,0 +1,33 @@
+{
+ "_about": "ArkhamDB 번역 형식(translations/<lang>/types.json 등)으로 내보낼 때 쓰는 카드 종류·클래스·하위 종류 이름. ArkhamDB에 번역이 없는 언어만 둔다. ja: 팬 번역 카드 PDF의 種別 표기와 규칙서 클래스 이름(守護者·探求者·放浪者·神秘者·生存者)을 따름, Claude가 정함(2026-12-07).",
+ "ja": {
+  "types": {
+   "act": "アクト",
+   "agenda": "アジェンダ",
+   "asset": "助力",
+   "enemy": "敵",
+   "event": "イベント",
+   "investigator": "探索者",
+   "location": "ロケーション",
+   "scenario": "シナリオ",
+   "story": "ストーリー",
+   "skill": "スキル",
+   "treachery": "危機",
+   "key": "鍵",
+   "enemy_location": "敵ロケーション"
+  },
+  "factions": {
+   "guardian": "守護者",
+   "mystic": "神秘者",
+   "mythos": "神話",
+   "neutral": "中立",
+   "rogue": "放浪者",
+   "seeker": "探求者",
+   "survivor": "生存者"
+  },
+  "subtypes": {
+   "basicweakness": "基本的弱点",
+   "weakness": "弱点"
+  }
+ }
+}

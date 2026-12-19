@@ -1,0 +1,17 @@
+# CLI command: full (JSONL workflow)
+# Convenience command: translate + apply in one step
+
+command: full
+
+# Required: path to source file
+input: ???
+
+# Optional: dataset type ('cards', 'story', 'locale'), or null to infer
+dataset_type: null
+
+# Optional: output directory (default: translated/)
+output_dir: null
+
+reference: null
+jsonl_path: null
+resume: true # Always skip already translated items

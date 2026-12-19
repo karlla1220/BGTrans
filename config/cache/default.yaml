@@ -1,0 +1,9 @@
+# @package _global_
+
+# Cache Configuration
+
+cache:
+  # Pipeline cache (translation results)
+  pipeline:
+    size: 1024  # max distinct source texts retained
+    ttl_seconds: 0  # 0 = disabled TTL (LRU size only)

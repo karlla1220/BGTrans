@@ -1,0 +1,10 @@
+# @package _global_
+
+# Paths Configuration
+
+paths:
+  data_dir: games/${game}/data
+  generated_dir: ${oc.env:BGTRANS_DATA_DIR,${oc.env:HOME}/.local/share/bgtrans}/${game}/generated
+  templates_dir: markdown_and_prompt
+  log_dir: logs
+  extra_traits: []  # 공식 목록에 없는 특성 파일(data_dir 기준), 예: [fan_made/dark_matter_traits.json]

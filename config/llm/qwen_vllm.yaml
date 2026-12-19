@@ -1,0 +1,22 @@
+# @package _global_
+
+# Self-hosted vLLM (OpenAI-compatible) Configuration
+# All LMs use the same vLLM server (default: qwen3.8-flash-next, 262k context).
+# Thinking is on by default: reasoning tokens count toward max_tokens, and a cut-off
+# answer costs more to retry than a high cap, so max_tokens is 16384.
+# For no-thinking runs use `llm=qwen_vllm_nothink`.
+
+llm:
+  # Translation LM
+  translate:
+    model_id: ${common.vllm_model}
+    api_key: ${common.vllm_key}
+    base_url: ${common.vllm_url}
+    temperature: 0.9
+    max_tokens: ${common.vllm_max_tokens}
+
+  # Optimizer LM (optional)
+BASE_URL: ${common.vllm_url}
+API_KEY: ${common.vllm_key}
+MODEL_NAME: ${common.vllm_model}
+OUTPUT_MAX_TOKENS: ${common.vllm_max_tokens}

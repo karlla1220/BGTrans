@@ -1,0 +1,6 @@
+# Default CLI config - no command (show help)
+command: help
+
+# Common fields (all commands use same structure)
+input: null
+reference: null

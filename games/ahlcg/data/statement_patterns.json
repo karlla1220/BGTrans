@@ -1,0 +1,466 @@
+{
+ "_about": "규칙 문형 사양(2026-12-04 사람 검토로 확정). 자연스럽게 옮겨도 공식 번역과 같은 문형은 넣지 않고, 게임 용어·게임 관례가 들어가 문형 정보가 없으면 틀리기 쉬운 것만 둔다. forms는 형태마다 영어 구문과 언어별 번역 구문의 짝이고, 구문 밖의 나머지 문장은 적지 않는다. X·Y·Z·N은 조사가 붙거나 어순이 바뀌는 자리다. '/'는 같은 형태의 대안(하나만 고른다). note는 언어별 안내. match는 HTML 태그와 [[ ]]를 걷은 영어 원문에 거는 정규식이다(src/retrieval/patterns.py). ja: 팬 번역 TM의 표현을 기준으로 Claude가 정함(2026-12-07).",
+ "patterns": [
+  {
+   "id": "when_would",
+   "match": "\\b[Ww]hen\\b[^.:]*\\bwould\\b",
+   "forms": [
+    {
+     "en": "When X would Y",
+     "ko": "X가 Y하려 할 때",
+     "ja": "XがYしようとする時に"
+    }
+   ],
+   "note": {
+    "ko": "would가 있으면 '~하려 할 때'로 옮겨 When('~할 때')과 구분한다. 효과가 일어나기 전에 끼어드는 시점이다.",
+    "ja": "would は「〜しようとする時に」として When（「〜する時に」）と区別する。効果が起こる前に割り込むタイミングである。"
+   }
+  },
+  {
+   "id": "after",
+   "match": "(^|\\] |[.:] )After\\b",
+   "forms": [
+    {
+     "en": "After X",
+     "ko": "X한 후",
+     "ja": "Xした後で"
+    }
+   ]
+  },
+  {
+   "id": "when",
+   "match": "(^|\\] |[.:] |– )When\\b",
+   "forms": [
+    {
+     "en": "When X",
+     "ko": "X할 때",
+     "ja": "Xする時に"
+    }
+   ]
+  },
+  {
+   "id": "at_end_start",
+   "match": "\\b[Aa]t the (end|start|beginning) of\\b",
+   "forms": [
+    {
+     "en": "at the end of the round",
+     "ko": "라운드 끝에",
+     "ja": "ラウンドの終わりに"
+    },
+    {
+     "en": "at the end of your turn",
+     "ko": "당신의 차례 끝에",
+     "ja": "君のターンの終わりに"
+    },
+    {
+     "en": "at the end of the X phase",
+     "ko": "X 단계 끝에",
+     "ja": "Xフェイズの終わりに"
+    },
+    {
+     "en": "at the start of each round",
+     "ko": "매 라운드 시작에",
+     "ja": "各ラウンドの開始時に"
+    }
+   ]
+  },
+  {
+   "id": "forced",
+   "match": "\\bForced -",
+   "forms": [
+    {
+     "en": "<b>Forced</b> -",
+     "ko": "<b>강제</b> -",
+     "ja": "<b>強制</b> –"
+    }
+   ]
+  },
+  {
+   "id": "revelation",
+   "match": "\\bRevelation -",
+   "forms": [
+    {
+     "en": "<b>Revelation</b> -",
+     "ko": "<b>폭로</b> -",
+     "ja": "<b>発覚</b> –"
+    },
+    {
+     "en": "put X into play in your threat area",
+     "ko": "X를 플레이 영역 중 당신의 위협 영역에 둡니다",
+     "ja": "Xを君の脅威エリアに置いてプレイに入れる"
+    }
+   ]
+  },
+  {
+   "id": "cost_colon",
+   "match": "\\b(Spend|Exhaust|Discard|Take|spend|exhaust|discard|take)\\b[^:.]{0,40}:",
+   "forms": [
+    {
+     "en": "Spend N X:",
+     "ko": "X를 N개 소비합니다:",
+     "ja": "XをN 個消費する:"
+    },
+    {
+     "en": "Exhaust X:",
+     "ko": "X를 소진합니다:",
+     "ja": "Xを疲弊状態にする:"
+    },
+    {
+     "en": "Discard X:",
+     "ko": "X를 버립니다:",
+     "ja": "Xを捨て札にする:"
+    },
+    {
+     "en": "Take N damage:",
+     "ko": "피해를 N 받습니다:",
+     "ja": "ダメージをN 点受ける:"
+    }
+   ],
+   "note": {
+    "ko": "쌍점 앞 비용도 '~합니다'로 끝내고 쌍점을 둔다. 비용이 둘이면 'X를 소진하고 Y를 1개 소비합니다:'."
+   }
+  },
+  {
+   "id": "may",
+   "match": "\\b[Yy]ou may\\b|\\bmay\\b",
+   "forms": [
+    {
+     "en": "You may X",
+     "ko": "당신은 X해도 됩니다",
+     "ja": "君はXしても良い"
+    }
+   ]
+  },
+  {
+   "id": "play_when",
+   "match": "\\bPlay (when|after|only during|during)\\b",
+   "forms": [
+    {
+     "en": "Play only during X",
+     "ko": "X 동안에만 플레이할 수 있습니다",
+     "ja": "Xの間にのみプレイする"
+    },
+    {
+     "en": "Play when X",
+     "ko": "X할 때 플레이할 수 있습니다",
+     "ja": "Xする時にプレイする"
+    }
+   ]
+  },
+  {
+   "id": "cannot_except",
+   "match": "\\bcannot\\b[^.]*\\bexcept\\b(?! for\\b)",
+   "forms": [
+    {
+     "en": "X cannot Y except by Z",
+     "ko": "X는 Z를 제외한 방법으로는 Y할 수 없습니다",
+     "ja": "XはZ以外の方法ではYすることができない"
+    },
+    {
+     "en": "X cannot Y except if Z",
+     "ko": "X는 Z하는 경우를 제외하고는 Y할 수 없습니다",
+     "ja": "XはZの場合を除きYすることができない"
+    }
+   ]
+  },
+  {
+   "id": "then",
+   "match": "\\bThen,",
+   "forms": [
+    {
+     "en": "Then,",
+     "ko": "그런 다음,",
+     "ja": "その後、"
+    }
+   ]
+  },
+  {
+   "id": "for_each",
+   "match": "\\b[Ff]or (each|every)\\b",
+   "forms": [
+    {
+     "en": "Y for each X",
+     "ko": "X마다 Y",
+     "ja": "XごとにY"
+    }
+   ],
+   "note": {
+    "ko": "수치 효과에는 '씩'을 붙인다(X마다 비용을 1씩 낮춥니다)."
+   }
+  },
+  {
+   "id": "point_by",
+   "match": "\\b[Ff]or each point you (fail|succeed)(ed)? by\\b",
+   "forms": [
+    {
+     "en": "for each point you succeed by",
+     "ko": "난이도를 넘어선 차이마다",
+     "ja": "成功した1 点ごとに"
+    },
+    {
+     "en": "for each point you fail by",
+     "ko": "난이도에 모자란 차이마다",
+     "ja": "不足した1 点ごとに"
+    }
+   ],
+   "note": {
+    "ko": "직역('1점마다')하지 않는다."
+   }
+  },
+  {
+   "id": "succeed_by",
+   "match": "\\b(succeed|fail)s? (a [^.]* )?by \\d+ or (more|less)\\b",
+   "forms": [
+    {
+     "en": "If you succeed by N or more",
+     "ko": "난이도를 넘어선 차이 N 이상으로 성공하면",
+     "ja": "N 点以上の差で成功した場合"
+    },
+    {
+     "en": "If you fail by N or less",
+     "ko": "난이도에 모자란 차이 N 이하로 실패하면",
+     "ja": "N 点以下の差で失敗した場合"
+    }
+   ]
+  },
+  {
+   "id": "take_dmg",
+   "match": "\\b[Tt]akes? \\d+ (direct )?(damage|horror)\\b",
+   "forms": [
+    {
+     "en": "Take N damage",
+     "ko": "피해를 N 받습니다",
+     "ja": "ダメージをN 点受ける"
+    },
+    {
+     "en": "Take N horror",
+     "ko": "공포를 N 받습니다",
+     "ja": "恐怖をN 点受ける"
+    },
+    {
+     "en": "Take N direct damage",
+     "ko": "직접적인 피해를 N 받습니다",
+     "ja": "直接的ダメージをN 点受ける"
+    }
+   ]
+  },
+  {
+   "id": "deal_dmg",
+   "match": "\\b[Dd]eals? \\d+ (damage|horror) to\\b",
+   "forms": [
+    {
+     "en": "Deal N damage to X",
+     "ko": "X에게 피해를 N 줍니다",
+     "ja": "XにダメージをN 点与える"
+    }
+   ]
+  },
+  {
+   "id": "heal",
+   "match": "\\b[Hh]eals? \\d+\\b",
+   "forms": [
+    {
+     "en": "Heal N damage",
+     "ko": "피해를 N 회복합니다",
+     "ja": "ダメージをN 点回復する"
+    },
+    {
+     "en": "Heal N damage and N horror",
+     "ko": "피해 N과 공포 N을 회복합니다",
+     "ja": "ダメージN 点と恐怖N 点を回復する"
+    }
+   ]
+  },
+  {
+   "id": "search",
+   "match": "\\b[Ss]earch\\b[^.]{0,60}\\bfor\\b",
+   "forms": [
+    {
+     "en": "Search X for Y and draw it",
+     "ko": "X에서 Y를 찾아서 뽑습니다",
+     "ja": "XからYを探し出して引く"
+    },
+    {
+     "en": "Shuffle your deck",
+     "ko": "당신의 덱을 섞습니다",
+     "ja": "君のデッキをシャッフルする"
+    }
+   ]
+  },
+  {
+   "id": "put_into_play",
+   "match": "\\binto play\\b|\\benters play\\b|\\bleaves play\\b",
+   "forms": [
+    {
+     "en": "Put X into play",
+     "ko": "X를 플레이 영역에 둡니다",
+     "ja": "Xをプレイに入れる"
+    },
+    {
+     "en": "X enters play",
+     "ko": "X가 플레이 영역에 들어옵니다",
+     "ja": "Xがプレイに入る"
+    },
+    {
+     "en": "X leaves play",
+     "ko": "X가 플레이 영역에서 나갑니다",
+     "ja": "Xがプレイを離れる"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "match": "\\bat your location\\b|\\bconnecting location\\b",
+   "forms": [
+    {
+     "en": "at your location",
+     "ko": "당신이 위치한 장소에(서)",
+     "ja": "君のロケーションに居る"
+    },
+    {
+     "en": "a connecting location",
+     "ko": "이어진 장소",
+     "ja": "接続したロケーション"
+    }
+   ]
+  },
+  {
+   "id": "remember",
+   "match": "\\b[Rr]emember that\\b",
+   "forms": [
+    {
+     "en": "Remember that you \"X.\"",
+     "ko": "당신은 \"X\"라고 기억합니다.",
+     "ja": "君が『X』ことを覚えておくこと。"
+    }
+   ]
+  },
+  {
+   "id": "record_log",
+   "match": "\\b[Rr]ecord in your [Cc]ampaign [Ll]og\\b",
+   "forms": [
+    {
+     "en": "Record in your Campaign Log that X",
+     "ko": "캠페인 기록지에 X라고 기록합니다",
+     "ja": "キャンペーンログに『X』と記録する"
+    }
+   ]
+  },
+  {
+   "id": "if_able",
+   "match": "\\bif able\\b",
+   "forms": [
+    {
+     "en": "X, if able",
+     "ko": "(가능하다면) X",
+     "ja": "可能であればX"
+    }
+   ]
+  },
+  {
+   "id": "objective",
+   "match": "\\bObjective -",
+   "forms": [
+    {
+     "en": "<b>Objective</b> -",
+     "ko": "<b>목표</b> -",
+     "ja": "<b>目的</b> –"
+    },
+    {
+     "en": "investigators may, as a group, spend the requisite number of clues to advance",
+     "ko": "조사자들은 함께 요구수량만큼 단서를 모아 소비함으로써 이번 주요목적을 진행해도 됩니다",
+     "ja": "探索者たちはグループとして必要な数のクルートークンを消費することで、進めても良い"
+    }
+   ]
+  },
+  {
+   "id": "prey_spawn",
+   "match": "\\b(Prey|Spawn) -",
+   "forms": [
+    {
+     "en": "<b>Prey</b> - X only.",
+     "ko": "<b>먹잇감</b> - 오직 X만 쫓습니다.",
+     "ja": "<b>獲物</b> – Xのみ。"
+    },
+    {
+     "en": "<b>Prey</b> -",
+     "ko": "<b>먹잇감</b> -",
+     "ja": "<b>獲物</b> –"
+    },
+    {
+     "en": "<b>Spawn</b> -",
+     "ko": "<b>출현</b> -",
+     "ja": "<b>出現</b> –"
+    }
+   ]
+  },
+  {
+   "id": "advance",
+   "match": "\\b[Aa]dvance\\b",
+   "forms": [
+    {
+     "en": "advance to agenda 2a",
+     "ko": "주요사건 2a로 진행합니다",
+     "ja": "アジェンダ2aに進む"
+    },
+    {
+     "en": "advance to act 2a",
+     "ko": "주요목적 2a로 진행합니다",
+     "ja": "アクト2aに進む"
+    }
+   ]
+  },
+  {
+   "id": "set_aside",
+   "match": "\\bset[- ]aside\\b",
+   "forms": [
+    {
+     "en": "the set-aside X",
+     "ko": "치워 두었던 X",
+     "ja": "脇に避けておいたX"
+    },
+    {
+     "en": "Set X aside, out of play",
+     "ko": "X를 비플레이 상태로 치워 둡니다",
+     "ja": "Xをプレイ外に脇に避けておく"
+    }
+   ]
+  },
+  {
+   "id": "in_play",
+   "match": "\\bin play\\b",
+   "forms": [
+    {
+     "en": "X in play",
+     "ko": "플레이 상태인 X",
+     "ja": "プレイ中のX"
+    }
+   ],
+   "note": {
+    "ko": "'begin the game with X in play'는 'X를 플레이 영역에 두고 게임을 시작합니다'."
+   }
+  },
+  {
+   "id": "deckbuilding_req",
+   "match": "Deckbuilding Requirements",
+   "forms": [
+    {
+     "en": "<b>Deckbuilding Requirements</b> (do not count toward deck size):",
+     "ko": "<b>덱 구성 요구조건</b>(덱 크기에 포함되지 않습니다):",
+     "ja": "<b>デッキ構築の必要事項</b> (デッキサイズの枚数に数えない):"
+    }
+   ]
+  },
+  {
+   "id": "connected",
+   "match": "\\bis connected to\\b",
+   "forms": [
+    {
+     "en": "X is connected to Y",
+     "ko": "X는 Y로 이어져 있습니다",
+     "ja": "XはYと接続している"
+    }
+   ]
+  }
+ ]
+}

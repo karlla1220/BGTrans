@@ -1,0 +1,1282 @@
+[
+  {
+    "en": "Investigator",
+    "ko": "조사자",
+    "ja": "探索者"
+  },
+  {
+    "en": "Enemy",
+    "ko": "적",
+    "ja": "敵"
+  },
+  {
+    "en": "Encounter",
+    "ko": "조우",
+    "ja": "遭遇"
+  },
+  {
+    "en": "Connecting Location",
+    "ko": "이어진 장소",
+    "ja": "接続したロケーション"
+  },
+  {
+    "en": "The Top Card of the [...] Deck",
+    "ko": "[...] 덱 맨 위 카드",
+    "ja": "[...]デッキの一番上のカード"
+  },
+  {
+    "en": "Draw X card(s)",
+    "ko": "카드를 X장 뽑습니다",
+    "ja": "カードをX 枚引く"
+  },
+  {
+    "en": "A, An",
+    "ko": "하나, 한",
+    "ja": "ひとつの"
+  },
+  {
+    "en": "Ability",
+    "ko": "기능",
+    "ja": "能力"
+  },
+  {
+    "en": "Constant Abilities",
+    "ko": "상시 기능",
+    "ja": "持続能力"
+  },
+  {
+    "en": "Forced Abilities",
+    "ko": "강제 기능",
+    "ja": "強制能力"
+  },
+  {
+    "en": "Revelation Abilities",
+    "ko": "폭로 기능",
+    "ja": "発覚能力"
+  },
+  {
+    "en": "Triggered Abilities",
+    "ko": "격발 기능",
+    "ja": "発動能力"
+  },
+  {
+    "en": "Keywords",
+    "ko": "키워드",
+    "ja": "キーワード"
+  },
+  {
+    "en": "Prey",
+    "ko": "먹잇감",
+    "ja": "獲物"
+  },
+  {
+    "en": "Action Designators",
+    "ko": "지정 행동",
+    "ja": "アクション指示子"
+  },
+  {
+    "en": "Act",
+    "ko": "주요목적",
+    "ja": "アクト"
+  },
+  {
+    "en": "Agenda",
+    "ko": "주요사건",
+    "ja": "アジェンダ"
+  },
+  {
+    "en": "Action",
+    "ko": "행동",
+    "ja": "アクション"
+  },
+  {
+    "en": "Activate Action",
+    "ko": "활성화 행동",
+    "ja": "実行アクション"
+  },
+  {
+    "en": "Active Player",
+    "ko": "활성 플레이어",
+    "ja": "現在のプレイヤー"
+  },
+  {
+    "en": "After",
+    "ko": "~한 후",
+    "ja": "後で"
+  },
+  {
+    "en": "Agenda Deck",
+    "ko": "주요사건 덱",
+    "ja": "アジェンダデッキ"
+  },
+  {
+    "en": "Alert",
+    "ko": "경계",
+    "ja": "警戒"
+  },
+  {
+    "en": "Aloof",
+    "ko": "냉담한",
+    "ja": "遠隔"
+  },
+  {
+    "en": "\"As if...\"",
+    "ko": "마치 ... 것처럼",
+    "ja": "あたかも…であるかのように"
+  },
+  {
+    "en": "Asset Cards",
+    "ko": "자산 카드",
+    "ja": "助力カード"
+  },
+  {
+    "en": "Attach To",
+    "ko": "~에 부착하다",
+    "ja": "アタッチする"
+  },
+  {
+    "en": "Attacker",
+    "ko": "공격자",
+    "ja": "攻撃者"
+  },
+  {
+    "en": "Attacked",
+    "ko": "공격받은",
+    "ja": "攻撃先"
+  },
+  {
+    "en": "Attack of Opportunity",
+    "ko": "틈새 공격",
+    "ja": "優位攻撃"
+  },
+  {
+    "en": "Automatic Failure",
+    "ko": "자동 실패",
+    "ja": "自動的失敗"
+  },
+  {
+    "en": "Automatic Success",
+    "ko": "자동 성공",
+    "ja": "自動的成功"
+  },
+  {
+    "en": "Base Value",
+    "ko": "기본값",
+    "ja": "基礎値"
+  },
+  {
+    "en": "Bearer",
+    "ko": "보유자",
+    "ja": "担い手"
+  },
+  {
+    "en": "Blank",
+    "ko": "백지화",
+    "ja": "ブランク"
+  },
+  {
+    "en": "Bonded",
+    "ko": "결속",
+    "ja": "絆"
+  },
+  {
+    "en": "Campaign Play",
+    "ko": "캠페인 플레이",
+    "ja": "キャンペーンプレイ"
+  },
+  {
+    "en": "Experience",
+    "ko": "경험치",
+    "ja": "経験値"
+  },
+  {
+    "en": "Trauma",
+    "ko": "트라우마",
+    "ja": "トラウマ"
+  },
+  {
+    "en": "Defeat by Card Ability",
+    "ko": "카드 기능으로 쓰러지다",
+    "ja": "カード能力で倒される"
+  },
+  {
+    "en": "Advancing to Next Scenario",
+    "ko": "다음 시나리오로 진행",
+    "ja": "次のシナリオに進む"
+  },
+  {
+    "en": "Joining or Leaving a Campaign",
+    "ko": "캠페인에 합류 또는 이탈",
+    "ja": "キャンペーンへの参加と離脱"
+  },
+  {
+    "en": "Cancel",
+    "ko": "취소",
+    "ja": "キャンセル"
+  },
+  {
+    "en": "Cannot",
+    "ko": "할 수 없습니다",
+    "ja": "できない"
+  },
+  {
+    "en": "Cardtypes",
+    "ko": "카드 종류",
+    "ja": "カード種別"
+  },
+  {
+    "en": "Chaos Tokens",
+    "ko": "혼돈 토큰",
+    "ja": "カオストークン"
+  },
+  {
+    "en": "Bless and Curse Tokens",
+    "ko": "축복 토큰과 저주 토큰",
+    "ja": "祝福トークンと呪いトークン"
+  },
+  {
+    "en": "Clues",
+    "ko": "단서",
+    "ja": "クルートークン"
+  },
+  {
+    "en": "Collection",
+    "ko": "보유 게임",
+    "ja": "コレクション"
+  },
+  {
+    "en": "Concealed X",
+    "ko": "은신 X",
+    "ja": "潜伏 X"
+  },
+  {
+    "en": "Concealed Mini-Cards",
+    "ko": "소형 은신 카드",
+    "ja": "潜伏ミニカード"
+  },
+  {
+    "en": "Control",
+    "ko": "조종",
+    "ja": "制御"
+  },
+  {
+    "en": "Copy",
+    "ko": "사본",
+    "ja": "コピー"
+  },
+  {
+    "en": "Costs",
+    "ko": "비용",
+    "ja": "コスト"
+  },
+  {
+    "en": "Dealing Damage",
+    "ko": "피해 주기",
+    "ja": "ダメージを与える"
+  },
+  {
+    "en": "Dealing Horror",
+    "ko": "공포 주기",
+    "ja": "恐怖を与える"
+  },
+  {
+    "en": "Damage",
+    "ko": "피해",
+    "ja": "ダメージ"
+  },
+  {
+    "en": "Horror",
+    "ko": "공포",
+    "ja": "恐怖"
+  },
+  {
+    "en": "Deck",
+    "ko": "덱",
+    "ja": "デッキ"
+  },
+  {
+    "en": "Deckbuilding",
+    "ko": "덱 구성",
+    "ja": "デッキ構築"
+  },
+  {
+    "en": "Classes",
+    "ko": "역할군",
+    "ja": "クラス"
+  },
+  {
+    "en": "Defeat",
+    "ko": "쓰러지다",
+    "ja": "倒される"
+  },
+  {
+    "en": "Delayed Effects",
+    "ko": "지연 효과",
+    "ja": "遅延効果"
+  },
+  {
+    "en": "Different",
+    "ko": "서로 다른",
+    "ja": "異なる"
+  },
+  {
+    "en": "Difficulty (level)",
+    "ko": "난이도(레벨)",
+    "ja": "難易度(レベル)"
+  },
+  {
+    "en": "Difficulty (skill tests)",
+    "ko": "난이도(능력 테스트)",
+    "ja": "難易度(スキルチェック)"
+  },
+  {
+    "en": "Direct Damage",
+    "ko": "직접적인 피해",
+    "ja": "直接的ダメージ"
+  },
+  {
+    "en": "Direct Horror",
+    "ko": "직접적인 공포",
+    "ja": "直接的恐怖"
+  },
+  {
+    "en": "Discard Pile",
+    "ko": "버린 카드 더미",
+    "ja": "捨て札"
+  },
+  {
+    "en": "Doom",
+    "ko": "파멸",
+    "ja": "破滅"
+  },
+  {
+    "en": "Draw Action",
+    "ko": "카드 뽑기 행동",
+    "ja": "カードを引くアクション"
+  },
+  {
+    "en": "Drawing Cards",
+    "ko": "카드 뽑기",
+    "ja": "カードを引く"
+  },
+  {
+    "en": "Effects",
+    "ko": "효과",
+    "ja": "効果"
+  },
+  {
+    "en": "Elimination",
+    "ko": "탈락",
+    "ja": "排除"
+  },
+  {
+    "en": "Elusive",
+    "ko": "도주",
+    "ja": "人目を避ける"
+  },
+  {
+    "en": "Empty Location",
+    "ko": "텅 빈 장소",
+    "ja": "誰も居ないロケーション"
+  },
+  {
+    "en": "Encounter Cards",
+    "ko": "조우 카드",
+    "ja": "遭遇カード"
+  },
+  {
+    "en": "Scenario Cards",
+    "ko": "시나리오 카드",
+    "ja": "シナリオカード"
+  },
+  {
+    "en": "Encounter Deck",
+    "ko": "조우 덱",
+    "ja": "遭遇デッキ"
+  },
+  {
+    "en": "Encounter Set",
+    "ko": "조우 세트",
+    "ja": "遭遇セット"
+  },
+  {
+    "en": "Enemy Cards",
+    "ko": "적 카드",
+    "ja": "敵カード"
+  },
+  {
+    "en": "Enemy Engagement",
+    "ko": "적 교전",
+    "ja": "敵の交戦"
+  },
+  {
+    "en": "Enemy Phase",
+    "ko": "적 단계",
+    "ja": "敵フェイズ"
+  },
+  {
+    "en": "Engage Action",
+    "ko": "교전 행동",
+    "ja": "交戦アクション"
+  },
+  {
+    "en": "Enters Play",
+    "ko": "플레이 영역에 들어오다",
+    "ja": "プレイに入る"
+  },
+  {
+    "en": "Evade Action",
+    "ko": "회피 행동",
+    "ja": "回避アクション"
+  },
+  {
+    "en": "Evade",
+    "ko": "회피",
+    "ja": "回避"
+  },
+  {
+    "en": "Event Cards",
+    "ko": "이벤트 카드",
+    "ja": "イベントカード"
+  },
+  {
+    "en": "Exceptional",
+    "ko": "특별",
+    "ja": "格別"
+  },
+  {
+    "en": "Exhaust, Exhausted",
+    "ko": "소진",
+    "ja": "疲弊、疲弊状態"
+  },
+  {
+    "en": "Exile",
+    "ko": "추방",
+    "ja": "追放"
+  },
+  {
+    "en": "Explore",
+    "ko": "탐사",
+    "ja": "探検"
+  },
+  {
+    "en": "Fast",
+    "ko": "신속",
+    "ja": "迅速"
+  },
+  {
+    "en": "Fight Action",
+    "ko": "전투 행동",
+    "ja": "戦闘アクション"
+  },
+  {
+    "en": "Flavor Text",
+    "ko": "읽을거리",
+    "ja": "フレーバーテキスト"
+  },
+  {
+    "en": "Flood Tokens",
+    "ko": "침수 토큰",
+    "ja": "浸水トークン"
+  },
+  {
+    "en": "Gains",
+    "ko": "획득하다",
+    "ja": "得る"
+  },
+  {
+    "en": "Game",
+    "ko": "게임",
+    "ja": "ゲーム"
+  },
+  {
+    "en": "Hand Size",
+    "ko": "손에 들 수 있는 카드 장수 제한",
+    "ja": "手札サイズ"
+  },
+  {
+    "en": "Haunted",
+    "ko": "신들린",
+    "ja": "憑依"
+  },
+  {
+    "en": "Heal",
+    "ko": "회복",
+    "ja": "回復する"
+  },
+  {
+    "en": "Health and Damage",
+    "ko": "체력과 피해",
+    "ja": "体力とダメージ"
+  },
+  {
+    "en": "Hidden",
+    "ko": "숨김",
+    "ja": "秘匿"
+  },
+  {
+    "en": "Hunter",
+    "ko": "사냥꾼",
+    "ja": "ハンター"
+  },
+  {
+    "en": "Immune",
+    "ko": "면역",
+    "ja": "耐性"
+  },
+  {
+    "en": "In Play",
+    "ko": "플레이 상태",
+    "ja": "プレイ中"
+  },
+  {
+    "en": "Out of Play",
+    "ko": "비플레이 상태",
+    "ja": "プレイ外"
+  },
+  {
+    "en": "In Player Order",
+    "ko": "플레이어 순서대로",
+    "ja": "プレイヤーの順番で"
+  },
+  {
+    "en": "Instead",
+    "ko": "그 대신",
+    "ja": "代わりに"
+  },
+  {
+    "en": "Investigate Action",
+    "ko": "조사 행동",
+    "ja": "調査アクション"
+  },
+  {
+    "en": "Investigation Phase",
+    "ko": "조사 단계",
+    "ja": "探索者フェイズ"
+  },
+  {
+    "en": "Investigator Deck",
+    "ko": "조사자 덱",
+    "ja": "探索者デッキ"
+  },
+  {
+    "en": "Keys (Innsmouth)",
+    "ko": "열쇠(토큰) - 인스머스에 드리운 음모",
+    "ja": "鍵(トークン) - インスマスに立ちこめる陰謀"
+  },
+  {
+    "en": "Keys (Scarlet Keys)",
+    "ko": "열쇠(카드) - 진홍색 열쇠",
+    "ja": "鍵(カード) - 緋色の鍵"
+  },
+  {
+    "en": "Killed Investigators",
+    "ko": "사망한 조사자",
+    "ja": "死亡した探索者"
+  },
+  {
+    "en": "Insane Investigators",
+    "ko": "미친 조사자",
+    "ja": "発狂した探索者"
+  },
+  {
+    "en": "Lasting Effects",
+    "ko": "지속 효과",
+    "ja": "残存効果"
+  },
+  {
+    "en": "Lead Investigator",
+    "ko": "대표 조사자",
+    "ja": "探索者リーダー"
+  },
+  {
+    "en": "Leaves Play",
+    "ko": "플레이 영역에서 나가다",
+    "ja": "プレイを離れる"
+  },
+  {
+    "en": "Limits and Maximums",
+    "ko": "한정 및 최대",
+    "ja": "限界と最大"
+  },
+  {
+    "en": "Location Cards",
+    "ko": "장소 카드",
+    "ja": "ロケーションカード"
+  },
+  {
+    "en": "Massive",
+    "ko": "거대한",
+    "ja": "巨大"
+  },
+  {
+    "en": "May",
+    "ko": "해도 됩니다",
+    "ja": "しても良い"
+  },
+  {
+    "en": "Modifiers",
+    "ko": "보정값",
+    "ja": "修正値"
+  },
+  {
+    "en": "Move",
+    "ko": "이동",
+    "ja": "移動"
+  },
+  {
+    "en": "Move Action",
+    "ko": "이동 행동",
+    "ja": "移動アクション"
+  },
+  {
+    "en": "Mulligan",
+    "ko": "멀리건",
+    "ja": "マリガン"
+  },
+  {
+    "en": "Must",
+    "ko": "해야 합니다",
+    "ja": "しなければならない"
+  },
+  {
+    "en": "Myriad",
+    "ko": "무수한",
+    "ja": "無数"
+  },
+  {
+    "en": "Mythos Phase",
+    "ko": "신화 단계",
+    "ja": "神話フェイズ"
+  },
+  {
+    "en": "Nearest",
+    "ko": "가장 가까운",
+    "ja": "最も近い"
+  },
+  {
+    "en": "Ownership",
+    "ko": "소유권",
+    "ja": "所有権"
+  },
+  {
+    "en": "Parley",
+    "ko": "협상",
+    "ja": "交渉"
+  },
+  {
+    "en": "Patrol",
+    "ko": "순찰",
+    "ja": "巡回"
+  },
+  {
+    "en": "Per Investigator",
+    "ko": "조사자당",
+    "ja": "探索者毎に"
+  },
+  {
+    "en": "Peril",
+    "ko": "위험",
+    "ja": "危難"
+  },
+  {
+    "en": "Permanent",
+    "ko": "영속",
+    "ja": "常在"
+  },
+  {
+    "en": "Play",
+    "ko": "플레이하다",
+    "ja": "プレイする"
+  },
+  {
+    "en": "Play Action",
+    "ko": "플레이 행동",
+    "ja": "プレイアクション"
+  },
+  {
+    "en": "Play Restrictions, Permissions, and Instructions",
+    "ko": "플레이 제한, 허용, 지시",
+    "ja": "プレイの制限、許可、指示"
+  },
+  {
+    "en": "Deal damage",
+    "ko": "피해를 주다",
+    "ja": "ダメージを与える"
+  },
+  {
+    "en": "Deal horror",
+    "ko": "공포를 주다",
+    "ja": "恐怖を与える"
+  },
+  {
+    "en": "Take damage",
+    "ko": "피해를 받다",
+    "ja": "ダメージを受ける"
+  },
+  {
+    "en": "Take horror",
+    "ko": "공포를 받다",
+    "ja": "恐怖を受ける"
+  },
+  {
+    "en": "Printed",
+    "ko": "인쇄된",
+    "ja": "印刷された"
+  },
+  {
+    "en": "Current Act",
+    "ko": "현재 주요목적",
+    "ja": "現在のアクトカード"
+  },
+  {
+    "en": "Additional Action",
+    "ko": "추가 행동",
+    "ja": "追加のアクション"
+  },
+  {
+    "en": "Auto-Fail Token",
+    "ko": "자동 실패 토큰",
+    "ja": "自動的失敗トークン"
+  },
+  {
+    "en": "Elder Sign Token",
+    "ko": "고대 표식 토큰",
+    "ja": "エルダーサイン・トークン"
+  },
+  {
+    "en": "Bless Token",
+    "ko": "축복 토큰",
+    "ja": "祝福トークン"
+  },
+  {
+    "en": "Curse Token",
+    "ko": "저주 토큰",
+    "ja": "呪いトークン"
+  },
+  {
+    "en": "Physical Trauma",
+    "ko": "육체적 트라우마",
+    "ja": "身体的トラウマ"
+  },
+  {
+    "en": "Mental Trauma",
+    "ko": "정신적 트라우마",
+    "ja": "精神的トラウマ"
+  },
+  {
+    "en": "Killed",
+    "ko": "사망한",
+    "ja": "死亡した"
+  },
+  {
+    "en": "Insane",
+    "ko": "미친",
+    "ja": "発狂した"
+  },
+  {
+    "en": "Engaged",
+    "ko": "교전 중인",
+    "ja": "交戦中の"
+  },
+  {
+    "en": "Additional Cost",
+    "ko": "추가 비용",
+    "ja": "追加のコスト"
+  },
+  {
+    "en": "Resource Cost",
+    "ko": "자원 비용",
+    "ja": "リソースコスト"
+  },
+  {
+    "en": "Ability Cost",
+    "ko": "기능 비용",
+    "ja": "能力のコスト"
+  },
+  {
+    "en": "Current Agenda",
+    "ko": "현재 주요사건",
+    "ja": "現在のアジェンダカード"
+  },
+  {
+    "en": "Priority of Simultaneous Resolution",
+    "ko": "동시 해결의 우선권",
+    "ja": "同時解決の優先順位"
+  },
+  {
+    "en": "Takes precedence",
+    "ko": "우선합니다",
+    "ja": "優先する"
+  },
+  {
+    "en": "Put into Play",
+    "ko": "플레이 영역에 두다",
+    "ja": "プレイに入れる"
+  },
+  {
+    "en": "Qualifiers",
+    "ko": "수식 어구",
+    "ja": "限定語"
+  },
+  {
+    "en": "Ready",
+    "ko": "준비",
+    "ja": "待機状態"
+  },
+  {
+    "en": "Removed from Game",
+    "ko": "게임에서 제거하다",
+    "ja": "ゲームから取り除く"
+  },
+  {
+    "en": "Researched",
+    "ko": "연구됨",
+    "ja": "研究済み"
+  },
+  {
+    "en": "Resign",
+    "ko": "후퇴",
+    "ja": "離脱"
+  },
+  {
+    "en": "Resource Action",
+    "ko": "자원 행동",
+    "ja": "リソースアクション"
+  },
+  {
+    "en": "Resources",
+    "ko": "자원",
+    "ja": "リソーストークン"
+  },
+  {
+    "en": "Retaliate",
+    "ko": "보복",
+    "ja": "報復"
+  },
+  {
+    "en": "Revelation",
+    "ko": "폭로",
+    "ja": "発覚"
+  },
+  {
+    "en": "Sanity and Horror",
+    "ko": "정신력과 공포",
+    "ja": "正気度と恐怖"
+  },
+  {
+    "en": "Seal",
+    "ko": "봉인",
+    "ja": "封印"
+  },
+  {
+    "en": "Search",
+    "ko": "찾다",
+    "ja": "探す"
+  },
+  {
+    "en": "Self-Referential Text",
+    "ko": "스스로를 지칭하는 문구",
+    "ja": "自己言及文章"
+  },
+  {
+    "en": "Set Aside",
+    "ko": "치워 두다",
+    "ja": "脇に避けておく"
+  },
+  {
+    "en": "Skill Cards",
+    "ko": "능력 카드",
+    "ja": "スキルカード"
+  },
+  {
+    "en": "Skill Tests",
+    "ko": "능력 테스트",
+    "ja": "スキルチェック"
+  },
+  {
+    "en": "Slots",
+    "ko": "슬롯",
+    "ja": "スロット"
+  },
+  {
+    "en": "Accessory slot",
+    "ko": "액세서리 슬롯",
+    "ja": "アクセサリースロット"
+  },
+  {
+    "en": "Body slot",
+    "ko": "신체 슬롯",
+    "ja": "身体スロット"
+  },
+  {
+    "en": "Ally",
+    "ko": "조력자",
+    "ja": "協力者"
+  },
+  {
+    "en": "Ally slot",
+    "ko": "조력자 슬롯",
+    "ja": "協力者スロット"
+  },
+  {
+    "en": "Hand slot",
+    "ko": "손 슬롯",
+    "ja": "手スロット"
+  },
+  {
+    "en": "Arcane slot",
+    "ko": "마법 슬롯",
+    "ja": "魔術スロット"
+  },
+  {
+    "en": "Tarot slot",
+    "ko": "타로 슬롯",
+    "ja": "タロットスロット"
+  },
+  {
+    "en": "Spawn",
+    "ko": "출현",
+    "ja": "出現"
+  },
+  {
+    "en": "Standalone Mode",
+    "ko": "독립 시나리오 모드",
+    "ja": "スタンドアロンモード"
+  },
+  {
+    "en": "Story Cards",
+    "ko": "이야기 카드",
+    "ja": "ストーリーカード"
+  },
+  {
+    "en": "Surge",
+    "ko": "급증",
+    "ja": "殺到"
+  },
+  {
+    "en": "Swarming X",
+    "ko": "무리 X",
+    "ja": "群れ X"
+  },
+  {
+    "en": "Taking Damage/Horror",
+    "ko": "피해/공포 받기",
+    "ja": "ダメージ/恐怖を受ける"
+  },
+  {
+    "en": "Target",
+    "ko": "대상",
+    "ja": "対象"
+  },
+  {
+    "en": "Then",
+    "ko": "그런 다음",
+    "ja": "その後"
+  },
+  {
+    "en": "Threat Area",
+    "ko": "위협 영역",
+    "ja": "脅威エリア"
+  },
+  {
+    "en": "Tokens, Running out of",
+    "ko": "토큰이 다 떨어졌을 때",
+    "ja": "トークンが尽きた時"
+  },
+  {
+    "en": "Traits",
+    "ko": "특성",
+    "ja": "属性"
+  },
+  {
+    "en": "Treachery Cards",
+    "ko": "음모 카드",
+    "ja": "危機カード"
+  },
+  {
+    "en": "Treachery",
+    "ko": "음모",
+    "ja": "危機"
+  },
+  {
+    "en": "Triggering Condition",
+    "ko": "격발 조건",
+    "ja": "発動条件"
+  },
+  {
+    "en": "Unique",
+    "ko": "고유",
+    "ja": "ユニーク"
+  },
+  {
+    "en": "Upkeep Phase",
+    "ko": "정리 단계",
+    "ja": "復帰フェイズ"
+  },
+  {
+    "en": "Uses (X \"type\")",
+    "ko": "사용(“종류” X)",
+    "ja": "使用 (\"種類\" X)"
+  },
+  {
+    "en": "Vengeance X",
+    "ko": "복수 X",
+    "ja": "復讐ポイント X"
+  },
+  {
+    "en": "Victory Display",
+    "ko": "승점 더미",
+    "ja": "勝利カード置き場"
+  },
+  {
+    "en": "Victory Points",
+    "ko": "승점",
+    "ja": "勝利ポイント"
+  },
+  {
+    "en": "Weakness",
+    "ko": "약점",
+    "ja": "弱点"
+  },
+  {
+    "en": "Basic Weakness",
+    "ko": "기본 약점",
+    "ja": "基本的弱点"
+  },
+  {
+    "en": "When",
+    "ko": "~할 때",
+    "ja": "時に"
+  },
+  {
+    "en": "Your",
+    "ko": "당신의",
+    "ja": "君の"
+  },
+  {
+    "en": "You",
+    "ko": "당신",
+    "ja": "君"
+  },
+  {
+    "en": "Investigators may, as a group, spend the requisite number of clues",
+    "ko": "조사자들은 함께 요구수량만큼 단서를 모아 소비해도 됩니다",
+    "ja": "探索者たちはグループとして必要な数のクルートークンを消費しても良い"
+  },
+  {
+    "en": "Advance",
+    "ko": "진행하다",
+    "ja": "進める"
+  },
+  {
+    "en": "Remember \"X\"",
+    "ko": "“X”라고 기억합니다.",
+    "ja": "『X』ことを覚えておく"
+  },
+  {
+    "en": "If",
+    "ko": "~라면",
+    "ja": "場合"
+  },
+  {
+    "en": "Would",
+    "ko": "~하려 하다",
+    "ja": "しようとする"
+  },
+  {
+    "en": "For each",
+    "ko": "~마다",
+    "ja": "毎に"
+  },
+  {
+    "en": "Up to",
+    "ko": "최대",
+    "ja": "まで"
+  },
+  {
+    "en": "Spend",
+    "ko": "소비하다",
+    "ja": "消費する"
+  },
+  {
+    "en": "Commit",
+    "ko": "소모하다",
+    "ja": "使用する"
+  },
+  {
+    "en": "Discover",
+    "ko": "발견하다",
+    "ja": "発見する"
+  },
+  {
+    "en": "Shroud",
+    "ko": "장막값",
+    "ja": "隠伏値"
+  },
+  {
+    "en": "Reveal",
+    "ko": "공개하다",
+    "ja": "解明する"
+  },
+  {
+    "en": "Doom Threshold",
+    "ko": "파멸 한계값",
+    "ja": "破滅閾値"
+  },
+  {
+    "en": "Victory X",
+    "ko": "승점 X점",
+    "ja": "勝利ポイント X 点"
+  },
+  {
+    "en": "Customizable",
+    "ko": "맞춤형",
+    "ja": "カスタマイズ可能"
+  },
+  {
+    "en": "Objective",
+    "ko": "목표",
+    "ja": "目的"
+  },
+  {
+    "en": "Succeed by",
+    "ko": "난이도를 넘어선 차이",
+    "ja": "点以上の差で成功"
+  },
+  {
+    "en": "Fail by",
+    "ko": "난이도에 모자란 차이",
+    "ja": "不足した"
+  },
+  {
+    "en": "Test",
+    "ko": "테스트하다",
+    "ja": "スキルチェックを行う"
+  },
+  {
+    "en": "Until the end of",
+    "ko": "~가 끝날 때까지",
+    "ja": "が終わるまでの間"
+  },
+  {
+    "en": "For this skill test",
+    "ko": "이번 능력 테스트에서",
+    "ja": "このスキルチェックで"
+  },
+  {
+    "en": "Each investigator",
+    "ko": "모든 조사자",
+    "ja": "各探索者"
+  },
+  {
+    "en": "At your location",
+    "ko": "당신이 위치한 장소",
+    "ja": "君のロケーションに居る"
+  },
+  {
+    "en": "Unless",
+    "ko": "~하지 않는 한",
+    "ja": "でない限り"
+  },
+  {
+    "en": "Either ... or",
+    "ko": "~하거나 (또는)",
+    "ja": "…か、または…のどちらか"
+  },
+  {
+    "en": "Choose one",
+    "ko": "다음 중 하나를 선택합니다",
+    "ja": "以下から1 つを選ぶ"
+  },
+  {
+    "en": "If able",
+    "ko": "가능하다면",
+    "ja": "可能であれば"
+  },
+  {
+    "en": "Record in your Campaign Log",
+    "ko": "캠페인 기록지에 기록합니다",
+    "ja": "キャンペーンログに記録する"
+  },
+  {
+    "en": "X is the number of",
+    "ko": "X는 ~의 수입니다",
+    "ja": "X は…の数"
+  },
+  {
+    "en": "Deckbuilding Requirements",
+    "ko": "덱 구성 요구조건",
+    "ja": "デッキ構築の必要事項"
+  },
+  {
+    "en": "Is connected to",
+    "ko": "~로 이어져 있다",
+    "ja": "と接続している"
+  },
+  {
+    "en": "Do not",
+    "ko": "~하지 않습니다",
+    "ja": "しない"
+  },
+  {
+    "en": "Look at",
+    "ko": "확인해 보다",
+    "ja": "見る"
+  },
+  {
+    "en": "Take an action",
+    "ko": "행동을 수행하다",
+    "ja": "アクションを行う"
+  },
+  {
+    "en": "Perform",
+    "ko": "실시하다",
+    "ja": "行う"
+  },
+  {
+    "en": "Another",
+    "ko": "다른",
+    "ja": "他の"
+  },
+  {
+    "en": "Encounter discard pile",
+    "ko": "버린 조우 카드 더미",
+    "ja": "遭遇カードの捨て札"
+  },
+  {
+    "en": "Resolve",
+    "ko": "해결하다",
+    "ja": "解決する"
+  },
+  {
+    "en": "Upgrade",
+    "ko": "향상",
+    "ja": "アップグレード"
+  },
+  {
+    "en": "Replace",
+    "ko": "대체",
+    "ja": "置き換える"
+  },
+  {
+    "en": "Downgrade",
+    "ko": "약화",
+    "ja": "ダウングレード"
+  },
+  {
+    "en": "Play Area",
+    "ko": "플레이 영역",
+    "ja": "プレイエリア"
+  },
+  {
+    "en": "+X fight",
+    "ko": "+X 전투값",
+    "ja": "戦闘値+X"
+  },
+  {
+    "en": "+X evade",
+    "ko": "+X 회피값",
+    "ja": "回避値+X"
+  }
+]

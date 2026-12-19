@@ -1,0 +1,14 @@
+# @package _global_
+
+# Google Gemini Direct Configuration
+
+llm:
+  translate:
+    model_id: ${common.gemini_model}
+    api_key: ${common.gemini_api_key}
+    base_url: null
+    temperature: 0.9
+    max_tokens: ${common.default_max_tokens}
+    reasoning_effort: "medium"  # 2048 tokens thinking budget
+    fallback_model_id: ${common.fallback_model}
+    fallback_api_key: ${common.gemini_api_key}

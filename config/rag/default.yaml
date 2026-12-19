@@ -1,0 +1,10 @@
+# @package _global_
+
+# 공용 LanceDB (모든 워크트리가 같은 절대경로를 읽는다. 쓰기는 scripts/build_lancedb.py만)
+store:
+  uri: ${oc.env:BGTRANS_LANCEDB_URI,${oc.env:BGTRANS_DATA_DIR,${oc.env:HOME}/.local/share/bgtrans}/${game}/lancedb/${lang}}
+
+# 검색 서버(상시 서빙. 번역하는 동안 둘 다 떠 있어야 한다)
+retrieval:
+  late_interaction_url: ${oc.env:BGTRANS_LATE_URL,http://localhost:8113}  # Vultron, 용어 토큰 벡터
+  dense_url: ${oc.env:BGTRANS_DENSE_URL,http://localhost:8107}  # Nemotron-Embed, TM 청크 검색

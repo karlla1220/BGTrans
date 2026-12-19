@@ -1,0 +1,16 @@
+[
+ {
+  "en": "Each investigator takes 100 horror <i>(cannot be prevented)</i>.",
+  "ko": "모든 조사자는 공포를 100 받습니다 <i>(방어할 수 없습니다)</i>.",
+  "type_code": "agenda",
+  "pack_code": "ptc",
+  "source_key": "back_text"
+ },
+ {
+  "en": "The investigators must decide (choose one):\n- We have to warn the police about what's going on! <b>(→R1)</b>\n- The police won't believe us. We have to solve this mystery on our own. <b>(→R2)</b>",
+  "ko": "조사자들은 다음 중 하나를 선택해야 합니다:\n- 무슨 일이 벌어지고 있는지 경찰에 알려야 해요! <b>(→R1)</b>\n- 경찰은 우리 말을 믿지 않을 거예요. 우리 힘으로 이 수수께끼를 풀어야 해요. <b>(→R2)</b>",
+  "type_code": "act",
+  "pack_code": "ptc",
+  "source_key": "back_text"
+ }
+]

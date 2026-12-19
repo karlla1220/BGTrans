@@ -1,0 +1,7 @@
+# CLI command: quick translate
+command: quick
+
+# Common fields (all commands use same structure)
+# For quick: input=text to translate, reference=text type (rules|flavor|story|name)
+input: "[action] This [[Ally]] is for the lead investigator, Roland Banks."  # Set via cli.input=
+reference: rules  # Default text type, override via cli.reference=

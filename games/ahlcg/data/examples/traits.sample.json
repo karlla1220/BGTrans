@@ -1,0 +1,194 @@
+[
+  {
+    "id": "0233d0b9-8ff7-50a8-932e-043b08626418",
+    "source_lang": "en",
+    "source_text": "Depths",
+    "translations": {
+      "en": "Depths",
+      "de": "Tiefe",
+      "es": "Profundidades",
+      "fr": "Profondeurs",
+      "ko": "무저갱",
+      "pl": "Czeluście",
+      "ru": "Глубины",
+      "zh": "深海",
+      "zh-cn": "深海",
+      "ja": [
+        "深み",
+        "__CURATED__"
+      ]
+    },
+    "metadata": {
+      "category": "trait",
+      "cards": 4,
+      "votes": {
+        "de": {
+          "Tiefe": 4
+        },
+        "es": {
+          "Profundidades": 4
+        },
+        "fr": {
+          "Profondeurs": 4
+        },
+        "ko": {
+          "무저갱": 4
+        },
+        "pl": {
+          "Czeluście": 4
+        },
+        "ru": {
+          "Глубины": 4
+        },
+        "zh": {
+          "深海": 4
+        },
+        "zh-cn": {
+          "深海": 4
+        }
+      },
+      "ja_source": "claude"
+    }
+  },
+  {
+    "id": "00885604-6941-5225-aa17-03c30de2e500",
+    "source_lang": "en",
+    "source_text": "Misfortune",
+    "translations": {
+      "en": "Misfortune",
+      "de": "Pech",
+      "es": "Infortunio",
+      "it": "Malasorte",
+      "pl": "Niepowodzenie",
+      "ru": "Неудача",
+      "ko": [
+        "액운",
+        "불행",
+        "악운",
+        "__CURATED__"
+      ],
+      "ja": [
+        "災難",
+        "__CURATED__"
+      ]
+    },
+    "metadata": {
+      "category": "trait",
+      "cards": 2,
+      "votes": {
+        "de": {
+          "Pech": 2
+        },
+        "es": {
+          "Infortunio": 2
+        },
+        "it": {
+          "Malasorte": 2
+        },
+        "pl": {
+          "Niepowodzenie": 2
+        },
+        "ru": {
+          "Неудача": 2
+        }
+      },
+      "generated": {
+        "ko": {
+          "model": "claude-opus-5-5",
+          "best": "액운",
+          "candidates": [
+            {
+              "term": "액운",
+              "reason": "두 카드 모두 자원 손실, 피해·공포, 능력치 감소처럼 조사자에게 닥치는 나쁜 운을 나타내는 음모입니다. '액운'은 재앙을 부르는 운이라는 뜻을 짧은 명사로 정확히 담고, 특성 줄에 단독으로 놓여도 자연스럽습니다. 기존 특성 '행운(Fortune)'과 짝을 이루어 대비가 분명합니다. 반면 '불운'은 이미 카드명 'Bad Luck'에 쓰이고 있어 혼동을 피하기 위해 이 단어를 택했습니다."
+            },
+            {
+              "term": "불행",
+              "reason": "독일어 Pech, 러시아어 Неудача처럼 '나쁜 일이 닥침'이라는 의미가 직관적입니다. 다만 '운'의 뉘앙스가 약해 '행운(Fortune)'과의 대비가 흐려지고, 일상어 느낌이 강해 규칙 용어로서의 무게감은 다소 떨어집니다."
+            },
+            {
+              "term": "악운",
+              "reason": "'나쁜 운'이라는 뜻이 분명하고 '행운'과도 대응됩니다. 그러나 한국어에서 '악운이 강하다'처럼 위기를 모면하는 질긴 운이라는 상반된 의미로도 쓰입니다. 또한 카드명 '악랄한 운(Diabolical Luck)'과 겹쳐 보일 수 있어 차선책으로 둡니다."
+            }
+          ],
+          "collisions": {},
+          "proper_noun_overlap": {}
+        }
+      },
+      "ja_source": "claude"
+    }
+  },
+  {
+    "id": "0a8070d6-6cfd-54fc-8d5d-2f7c3a7ba3ef",
+    "source_lang": "en",
+    "source_text": "Bane",
+    "translations": {
+      "en": "Bane",
+      "de": "Unheil",
+      "es": "Desgracia",
+      "fr": "Fléau",
+      "it": "Anatema",
+      "pl": "Zmora",
+      "ru": "Несчастье",
+      "zh-cn": "祸害",
+      "ko": [
+        "재앙",
+        "화근",
+        "해악",
+        "__CURATED__"
+      ],
+      "ja": [
+        "災厄",
+        "__CURATED__"
+      ]
+    },
+    "metadata": {
+      "category": "trait",
+      "cards": 4,
+      "votes": {
+        "de": {
+          "Unheil": 4
+        },
+        "es": {
+          "Desgracia": 4
+        },
+        "fr": {
+          "Fléau": 4
+        },
+        "it": {
+          "Anatema": 4
+        },
+        "pl": {
+          "Zmora": 4
+        },
+        "ru": {
+          "Несчастье": 4
+        },
+        "zh-cn": {
+          "祸害": 4
+        }
+      },
+      "generated": {
+        "ko": {
+          "model": "claude-opus-5-5",
+          "best": "재앙",
+          "candidates": [
+            {
+              "term": "재앙",
+              "reason": "Bane은 파멸과 고통을 불러오는 근원을 뜻합니다. 이 특성이 붙은 카드는 모두 조사자의 손 카드와 자원, 행동을 앗아가는 음모 카드입니다. 프랑스어 Fléau, 독일어 Unheil과도 뜻이 일치합니다. 짧은 명사로 특성 줄에 단독으로 놓여도 자연스럽고 무게감이 있습니다. 기존 용어인 저주(Curse), 사술(Hex), 파멸(Doom), 위기(Hazard), 위험(Peril), 곤경(Hardship), 마름병(Blight)과도 겹치지 않습니다."
+            },
+            {
+              "term": "화근",
+              "reason": "'재앙의 근원'이라는 뜻이라 Bane의 어감에 가깝고 다른 용어와 혼동될 여지가 없습니다. 다만 일상어 느낌이 강하고, 특성 줄에서 다른 공포 계열 특성들과 나란히 놓으면 무게감이 다소 떨어집니다."
+            },
+            {
+              "term": "해악",
+              "reason": "조사자에게 해를 끼친다는 기능을 직접 드러내는 명사입니다. 다만 '피해(Damage)'와 의미가 가깝게 느껴질 수 있고, 추상적이어서 분위기가 약합니다. 번역 메모리의 '골칫거리'는 특정 카드 제목에 맞춰 각색된 표현이라 특성 용어로는 가볍습니다."
+            }
+          ],
+          "collisions": {}
+        }
+      },
+      "ja_source": "claude"
+    }
+  }
+]

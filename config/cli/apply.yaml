@@ -1,0 +1,13 @@
+# CLI command: apply (JSONL workflow)
+# Apply stored JSONL results to files
+
+command: apply
+
+# Common fields (for compatibility, not used)
+input: null
+reference: null
+
+# JSONL workflow specific fields
+jsonl_path: ???  # Required: path to JSONL file with stored results
+output_dir: null  # Optional: output directory (default: translated/)
+dataset_type: null  # Optional: dataset type, or null to detect from JSONL
